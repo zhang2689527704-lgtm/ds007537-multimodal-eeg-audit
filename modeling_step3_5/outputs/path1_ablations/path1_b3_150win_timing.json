@@ -1,0 +1,88 @@
+{
+  "hardware_and_software": {
+    "cpu": "Intel(R) Core(TM) i7-14650HX (16 cores / 24 logical threads, 2.20 GHz base)",
+    "ram_gb": 31.7,
+    "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "os": "Windows 10 (10.0.26200)",
+    "python": "3.11.13",
+    "pytorch": "2.10.0+cu128",
+    "numpy": "2.1.3",
+    "scipy": "1.15.3",
+    "sklearn": "1.6.1",
+    "omp_num_threads": 1,
+    "torch_num_threads": 1
+  },
+  "oof_int8_3seed": [
+    {
+      "task": "Binary_SM_vs_PV",
+      "pipeline": "Repaired_Streaming_MidConcat",
+      "n_seeds": 3,
+      "fp32_oof_f1_mean": 0.9234,
+      "fp32_oof_f1_sd": 0.0037,
+      "int8_oof_f1_mean": 0.9242,
+      "int8_oof_f1_sd": 0.0045,
+      "agree_mean": 0.99926,
+      "agree_min": 0.99852,
+      "max_prob_diff_mean": 0.04728,
+      "max_prob_diff_worst": 0.06108
+    },
+    {
+      "task": "ThreeClass_PV_SV_Game",
+      "pipeline": "Repaired_Streaming_MidConcat",
+      "n_seeds": 3,
+      "fp32_oof_f1_mean": 0.6681,
+      "fp32_oof_f1_sd": 0.0187,
+      "int8_oof_f1_mean": 0.6699,
+      "int8_oof_f1_sd": 0.0197,
+      "agree_mean": 0.99365,
+      "agree_min": 0.99286,
+      "max_prob_diff_mean": 0.06163,
+      "max_prob_diff_worst": 0.07524
+    }
+  ],
+  "timing_150_windows": {
+    "n_windows": 150,
+    "n_subjects": 30,
+    "algorithmic_window_ms": 20000.0,
+    "eeg_ms": {
+      "n": 150,
+      "mean_ms": 97.46,
+      "sd_ms": 3.618,
+      "median_ms": 97.137,
+      "p95_ms": 103.185,
+      "max_ms": 108.653
+    },
+    "et_imu_ms": {
+      "n": 150,
+      "mean_ms": 0.484,
+      "sd_ms": 0.036,
+      "median_ms": 0.481,
+      "p95_ms": 0.54,
+      "max_ms": 0.723
+    },
+    "ppg_gsr_ms": {
+      "n": 150,
+      "mean_ms": 0.804,
+      "sd_ms": 0.063,
+      "median_ms": 0.794,
+      "p95_ms": 0.909,
+      "max_ms": 1.185
+    },
+    "sequential_all_ms": {
+      "n": 150,
+      "mean_ms": 98.426,
+      "sd_ms": 3.496,
+      "median_ms": 98.262,
+      "p95_ms": 104.136,
+      "max_ms": 111.32
+    },
+    "threaded_parallel_all_ms": {
+      "n": 150,
+      "mean_ms": 96.675,
+      "sd_ms": 3.4,
+      "median_ms": 96.534,
+      "p95_ms": 102.116,
+      "max_ms": 108.586
+    }
+  }
+}

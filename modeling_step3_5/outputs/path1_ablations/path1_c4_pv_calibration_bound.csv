@@ -1,0 +1,5 @@
+config,raw_win_f1,raw_win_f1_sd,raw_win_auc,raw_majvote_k,raw_bal_acc,raw_fisher_p,raw_binom_p,pvcal_win_f1,pvcal_win_f1_sd,pvcal_win_auc,pvcal_majvote_k,pvcal_bal_acc,pvcal_fisher_p,pvcal_binom_p,delta_acc_cal_vs_raw,ci95_lo,ci95_hi,wilcoxon_p_cal_vs_raw,fdr_q_cal_vs_raw
+Offline Full Mid-Concat,0.5573,0.0736,0.6155,17,0.6179,0.2543,0.3449,0.7322,0.0246,0.8278,22,0.7846,0.0067,0.0037,0.1762,0.0254,0.321,0.06371028692749173,0.25484
+Offline GeoFree Mid-Concat,0.6441,0.0355,0.7076,20,0.7179,0.0296,0.0357,0.742,0.0025,0.8317,23,0.8179,0.0016,0.0009,0.1,-0.0563,0.252,0.27958948909220993,0.55918
+Streaming Full Mid-Concat,0.6732,0.021,0.7392,20,0.7179,0.0296,0.0357,0.6722,0.0118,0.7512,21,0.741,0.0163,0.0125,0.0048,-0.1806,0.1786,0.9616708689032041,0.96167
+Streaming GeoFree Mid-Concat,0.6846,0.0049,0.756,21,0.7513,0.0213,0.0125,0.7174,0.0188,0.797,22,0.7795,0.0056,0.0037,0.0349,-0.1234,0.1806,0.5480609268494383,0.73075

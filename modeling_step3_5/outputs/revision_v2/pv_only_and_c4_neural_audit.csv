@@ -1,0 +1,5 @@
+config,oof_acc,oof_f1,oof_f1_sd,oof_auc,n_sub,n_c0,n_c1,tn_c0,fp_c0,fn_c1,tp_c1,majvote_k,majvote_acc,rec_c0,rec_c1_minority,bal_acc,fisher_p_2sided
+PV-Only Off GeoFree (FastMMNet),0.4325,0.427,0.0213,0.4536,28,15,13,7,8,9,4,11,0.3929,0.4667,0.3077,0.3872,0.27606
+PV-Only Repaired Str GeoFree (FastMMNet),0.5468,0.5454,0.0157,0.5777,28,15,13,8,7,7,6,14,0.5,0.5333,0.4615,0.4974,1.0
+C4 Off GeoFree Zero-Shot (FastMMNet),0.6444,0.6441,0.0355,0.7076,28,15,13,10,5,3,10,20,0.7143,0.6667,0.7692,0.7179,0.02964
+C4 Off GeoFree + PV-Cal All (FastMMNet),0.7444,0.742,0.0025,0.8317,28,15,13,13,2,3,10,23,0.8214,0.8667,0.7692,0.8179,0.00162

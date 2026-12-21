@@ -1,0 +1,29 @@
+hp_setting,config,oof_f1,oof_auc
+"epochs=30, d=48, drop=0.3",Offline Full Mid-Concat,0.6617,0.8421
+"epochs=30, d=48, drop=0.3",Offline Full Cross-Attn,0.5931,0.7944
+"epochs=30, d=48, drop=0.3",Offline GeoFree Mid-Concat,0.5257,0.7559
+"epochs=30, d=48, drop=0.3",Streaming Full Mid-Concat,0.7272,0.8902
+"epochs=55, d=48, drop=0.3 (Default)",Offline Full Mid-Concat,0.7004,0.8488
+"epochs=55, d=48, drop=0.3 (Default)",Offline Full Cross-Attn,0.643,0.8222
+"epochs=55, d=48, drop=0.3 (Default)",Offline GeoFree Mid-Concat,0.5087,0.7414
+"epochs=55, d=48, drop=0.3 (Default)",Streaming Full Mid-Concat,0.7447,0.8925
+"epochs=100, d=48, drop=0.3",Offline Full Mid-Concat,0.703,0.8744
+"epochs=100, d=48, drop=0.3",Offline Full Cross-Attn,0.6839,0.8472
+"epochs=100, d=48, drop=0.3",Offline GeoFree Mid-Concat,0.5596,0.7699
+"epochs=100, d=48, drop=0.3",Streaming Full Mid-Concat,0.7472,0.8854
+"epochs=55, d=24, drop=0.3",Offline Full Mid-Concat,0.7259,0.8689
+"epochs=55, d=24, drop=0.3",Offline Full Cross-Attn,0.7006,0.8644
+"epochs=55, d=24, drop=0.3",Offline GeoFree Mid-Concat,0.5352,0.7558
+"epochs=55, d=24, drop=0.3",Streaming Full Mid-Concat,0.7897,0.9148
+"epochs=55, d=96, drop=0.3",Offline Full Mid-Concat,0.6989,0.872
+"epochs=55, d=96, drop=0.3",Offline Full Cross-Attn,0.7333,0.9016
+"epochs=55, d=96, drop=0.3",Offline GeoFree Mid-Concat,0.5661,0.7766
+"epochs=55, d=96, drop=0.3",Streaming Full Mid-Concat,0.7602,0.8912
+"epochs=55, d=48, drop=0.1",Offline Full Mid-Concat,0.6922,0.8525
+"epochs=55, d=48, drop=0.1",Offline Full Cross-Attn,0.6387,0.8159
+"epochs=55, d=48, drop=0.1",Offline GeoFree Mid-Concat,0.5389,0.7599
+"epochs=55, d=48, drop=0.1",Streaming Full Mid-Concat,0.7408,0.8861
+"epochs=55, d=48, drop=0.5",Offline Full Mid-Concat,0.688,0.8498
+"epochs=55, d=48, drop=0.5",Offline Full Cross-Attn,0.6339,0.8212
+"epochs=55, d=48, drop=0.5",Offline GeoFree Mid-Concat,0.509,0.7385
+"epochs=55, d=48, drop=0.5",Streaming Full Mid-Concat,0.75,0.8988

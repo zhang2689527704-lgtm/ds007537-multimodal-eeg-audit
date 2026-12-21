@@ -1,0 +1,5 @@
+task,cohort,regime,n_sub,off_nn_f1,str_nn_f1,nn_delta_acc,nn_p,off_lr_f1,str_lr_f1,lr_delta_acc,lr_p,nn_fdr_q,lr_fdr_q
+Binary_SM_vs_PV,Strict_EEG_Clean_N17,Full,17,0.9237,0.8887,-0.0327,0.04086,0.9245,0.9013,-0.0196,0.21312,0.16344,0.52897
+Binary_SM_vs_PV,Strict_EEG_Clean_N17,GeoFree,17,0.7433,0.7586,0.0174,0.53213,0.7781,0.8051,0.0301,0.32922,0.7007,0.52897
+ThreeClass_PV_SV_Game,Strict_EEG_Clean_N16,Full,16,0.6876,0.658,-0.0315,0.50138,0.7261,0.7285,-0.0028,0.39673,0.7007,0.52897
+ThreeClass_PV_SV_Game,Strict_EEG_Clean_N16,GeoFree,16,0.6143,0.6281,0.0065,0.7007,0.6411,0.6499,0.0097,0.75343,0.7007,0.75343

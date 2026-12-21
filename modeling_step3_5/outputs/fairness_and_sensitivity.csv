@@ -1,0 +1,17 @@
+task,axis,group_A,n_A,acc_A_mean,acc_A_median,present_cls_f1_A,group_B,n_B,acc_B_mean,acc_B_median,present_cls_f1_B,acc_gap_A_minus_B,gap_ci95_lo,gap_ci95_hi,p_mwu_acc,power_note,fdr_q_acc
+Binary_SM_vs_PV,Fairness_Sex,Male (M),20,0.9122,1.0,0.9038,Female (F),10,0.9822,1.0,0.9799,-0.07,-0.1556,0.0,0.2596,,0.9373
+Binary_SM_vs_PV,Fairness_Age,Younger (<=25),18,0.9247,1.0,0.9186,Older (>25),12,0.9519,1.0,0.9442,-0.0272,-0.1278,0.0562,0.5962,,0.9373
+Binary_SM_vs_PV,Fairness_AppType,Short-Video (S),15,0.8963,1.0,0.8873,Gaming (G),13,0.9744,1.0,0.9709,-0.0781,-0.1829,0.0119,0.1072,,0.8576
+Binary_SM_vs_PV,Sensitivity_BadCh,High Bads (>=15),6,0.9444,1.0,0.9362,Normal Bads (<15),24,0.9333,1.0,0.9267,0.0111,-0.0861,0.1019,0.9261,Low power (n<8),0.9373
+Binary_SM_vs_PV,Sensitivity_ICA,Max EOG ICA (==5),21,0.9492,1.0,0.943,Lower EOG ICA (<5),9,0.9037,1.0,0.896,0.0455,-0.0684,0.1968,0.4184,,0.9373
+Binary_SM_vs_PV,Sensitivity_QCTier,SEVERE QC,10,0.9111,1.0,0.9025,CLEAN+WARN QC,20,0.9478,1.0,0.9419,-0.0367,-0.1789,0.0756,0.9373,,0.9373
+Binary_SM_vs_PV,Sensitivity_ETValid,Low ET (<70%),3,0.7926,1.0,0.7893,Normal ET (>=70%),27,0.9514,1.0,0.9454,-0.1588,-0.563,0.0774,0.7417,Low power (n<8),0.9373
+Binary_SM_vs_PV,Sensitivity_IMUDrop,IMU Drop Flag,6,0.9444,0.9889,0.935,Normal IMU,24,0.9333,1.0,0.927,0.0111,-0.0833,0.1037,0.4773,Low power (n<8),0.9373
+ThreeClass_PV_SV_Game,Fairness_Sex,Male (M),20,0.6889,0.7667,0.6834,Female (F),8,0.7417,0.8222,0.712,-0.0528,-0.2567,0.1778,0.6271,,0.9082666666666667
+ThreeClass_PV_SV_Game,Fairness_Age,Younger (<=24),14,0.746,0.8,0.7339,Older (>24),14,0.6619,0.7333,0.6611,0.0841,-0.1112,0.2683,0.3555,,0.9082666666666667
+ThreeClass_PV_SV_Game,Fairness_AppType,Short-Video (S),15,0.6415,0.6444,0.7524,Gaming (G),13,0.7761,0.8444,0.8923,-0.1346,-0.3093,0.0455,0.1647,,0.9082666666666667
+ThreeClass_PV_SV_Game,Sensitivity_BadCh,High Bads (>=15),5,0.7067,0.8,0.6986,Normal Bads (<15),23,0.7034,0.7778,0.6972,0.0033,-0.2645,0.2678,0.8328,Low power (n<8),0.9409
+ThreeClass_PV_SV_Game,Sensitivity_ICA,Max EOG ICA (==5),19,0.7251,0.8444,0.7226,Lower EOG ICA (<5),9,0.6593,0.7778,0.6463,0.0659,-0.1335,0.2707,0.4732,,0.9082666666666667
+ThreeClass_PV_SV_Game,Sensitivity_QCTier,SEVERE QC,9,0.7111,0.7778,0.702,CLEAN+WARN QC,19,0.7006,0.8,0.6967,0.0105,-0.1778,0.191,0.9409,,0.9409
+ThreeClass_PV_SV_Game,Sensitivity_ETValid,Low ET (<70%),3,0.7481,0.8667,0.7649,Normal ET (>=70%),25,0.6987,0.7778,0.6916,0.0495,-0.3049,0.3182,0.6812,Low power (n<8),0.9082666666666667
+ThreeClass_PV_SV_Game,Sensitivity_IMUDrop,IMU Drop Flag,6,0.5926,0.6222,0.5503,Normal IMU,22,0.7343,0.8,0.7282,-0.1418,-0.3674,0.0805,0.2485,Low power (n<8),0.9082666666666667

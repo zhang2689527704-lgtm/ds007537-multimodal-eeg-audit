@@ -1,0 +1,11 @@
+task,config,oof_acc,oof_f1,oof_f1_sd,oof_auc,subj_acc_mean,subj_acc_sd,ens_f1,null_f1_mean,perm_p_f1_1sided,perm_p_auc_1sided
+Binary_SM_vs_PV,"DepthZ-Only (BB-STT Geom, LogReg)",0.8659,0.8486,0.0,0.9003,0.8659,0.1584,0.8486,0.4844,0.001,0.001
+Binary_SM_vs_PV,"DepthZ-Only (BB-STT Geom, RF)",0.8948,0.8793,0.0,0.9006,0.8948,0.1274,0.8793,0.4816,0.001,0.001
+Binary_SM_vs_PV,"Strictly Screen-Invariant (EEG+Pupil+Auto, Mid-Concat)",0.7279,0.7098,0.0041,0.7717,0.7279,0.2083,0.7126,0.4947,0.002,0.001
+Binary_SM_vs_PV,"Strictly Screen-Invariant (EEG+Pupil+Auto, LogReg)",0.7778,0.7589,0.0,0.8587,0.7778,0.1936,0.7589,0.493,0.001,0.001
+Binary_SM_vs_PV,"GeoFree Physio (Mid-Concat, Reference)",0.7346,0.7187,0.0023,0.8403,0.7346,0.2199,0.7156,0.4956,0.001,0.001
+ThreeClass_PV_SV_Game,"DepthZ-Only (BB-STT Geom, LogReg)",0.5222,0.5191,0.0,0.756,0.5222,0.27,0.5191,0.3286,0.001,0.001
+ThreeClass_PV_SV_Game,"DepthZ-Only (BB-STT Geom, RF)",0.6722,0.673,0.0,0.7958,0.6722,0.2462,0.673,0.3326,0.001,0.001
+ThreeClass_PV_SV_Game,"Strictly Screen-Invariant (EEG+Pupil+Auto, Mid-Concat)",0.5505,0.5422,0.0271,0.7324,0.5505,0.2822,0.5384,0.3272,0.001,0.001
+ThreeClass_PV_SV_Game,"Strictly Screen-Invariant (EEG+Pupil+Auto, LogReg)",0.627,0.6242,0.0,0.7986,0.627,0.2654,0.6242,0.3288,0.001,0.001
+ThreeClass_PV_SV_Game,"GeoFree Physio (Mid-Concat, Reference)",0.5275,0.5183,0.0115,0.7521,0.5275,0.2565,0.5198,0.3266,0.001,0.001

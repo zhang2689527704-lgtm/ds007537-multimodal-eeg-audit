@@ -1,0 +1,233 @@
+{
+  "binary": {
+    "int8_oof": {
+      "offline_midconcat": {
+        "seed": 42,
+        "n_params": 36192,
+        "size_fp32_kb": 155.78,
+        "size_int8_kb": 97.91,
+        "oof_acc_fp32": 0.9459,
+        "oof_acc_int8": 0.9459,
+        "oof_f1_fp32": 0.9401,
+        "oof_f1_int8": 0.9401,
+        "oof_auc_fp32": 0.9856,
+        "oof_auc_int8": 0.9855,
+        "oof_pred_agreement": 1.0,
+        "oof_max_prob_diff": 0.06026,
+        "oof_mean_prob_diff": 0.00164,
+        "latencies": {
+          "FP32_CPU_bs1": {
+            "mean_ms": 0.626,
+            "p95_ms": 0.703,
+            "throughput": 1598.2
+          },
+          "FP32_CPU_bs32": {
+            "mean_ms": 1.012,
+            "p95_ms": 1.543,
+            "throughput": 31630.6
+          },
+          "INT8_CPU_bs1": {
+            "mean_ms": 1.469,
+            "p95_ms": 2.295,
+            "throughput": 680.7
+          },
+          "INT8_CPU_bs32": {
+            "mean_ms": 1.874,
+            "p95_ms": 2.757,
+            "throughput": 17078.2
+          },
+          "FP32_GPU_bs1": {
+            "mean_ms": 1.511,
+            "p95_ms": 2.605,
+            "throughput": 662.0
+          },
+          "FP32_GPU_bs32": {
+            "mean_ms": 1.14,
+            "p95_ms": 1.236,
+            "throughput": 28066.7
+          }
+        }
+      },
+      "streaming_midconcat": {
+        "seed": 42,
+        "n_params": 36042,
+        "size_fp32_kb": 155.34,
+        "size_int8_kb": 97.97,
+        "oof_acc_fp32": 0.9511,
+        "oof_acc_int8": 0.9504,
+        "oof_f1_fp32": 0.9456,
+        "oof_f1_int8": 0.9448,
+        "oof_auc_fp32": 0.9874,
+        "oof_auc_int8": 0.9874,
+        "oof_pred_agreement": 0.9993,
+        "oof_max_prob_diff": 0.07244,
+        "oof_mean_prob_diff": 0.00173,
+        "latencies": {
+          "FP32_CPU_bs1": {
+            "mean_ms": 0.604,
+            "p95_ms": 0.695,
+            "throughput": 1654.6
+          },
+          "FP32_CPU_bs32": {
+            "mean_ms": 0.939,
+            "p95_ms": 1.428,
+            "throughput": 34071.7
+          },
+          "INT8_CPU_bs1": {
+            "mean_ms": 1.418,
+            "p95_ms": 1.982,
+            "throughput": 705.0
+          },
+          "INT8_CPU_bs32": {
+            "mean_ms": 1.866,
+            "p95_ms": 2.575,
+            "throughput": 17148.5
+          },
+          "FP32_GPU_bs1": {
+            "mean_ms": 1.708,
+            "p95_ms": 2.364,
+            "throughput": 585.6
+          },
+          "FP32_GPU_bs32": {
+            "mean_ms": 1.121,
+            "p95_ms": 1.165,
+            "throughput": 28547.4
+          }
+        }
+      }
+    }
+  },
+  "triclass": {
+    "int8_oof": {
+      "offline_midconcat": {
+        "seed": 42,
+        "n_params": 36241,
+        "size_fp32_kb": 155.97,
+        "size_int8_kb": 97.97,
+        "oof_acc_fp32": 0.7056,
+        "oof_acc_int8": 0.7056,
+        "oof_f1_fp32": 0.7004,
+        "oof_f1_int8": 0.7001,
+        "oof_auc_fp32": 0.8488,
+        "oof_auc_int8": 0.8487,
+        "oof_pred_agreement": 0.9937,
+        "oof_max_prob_diff": 0.06852,
+        "oof_mean_prob_diff": 0.00288,
+        "latencies": {
+          "FP32_CPU_bs1": {
+            "mean_ms": 0.642,
+            "p95_ms": 0.782,
+            "throughput": 1556.8
+          },
+          "FP32_CPU_bs32": {
+            "mean_ms": 0.949,
+            "p95_ms": 1.368,
+            "throughput": 33710.0
+          },
+          "INT8_CPU_bs1": {
+            "mean_ms": 1.305,
+            "p95_ms": 1.947,
+            "throughput": 766.4
+          },
+          "INT8_CPU_bs32": {
+            "mean_ms": 1.862,
+            "p95_ms": 2.637,
+            "throughput": 17184.4
+          },
+          "FP32_GPU_bs1": {
+            "mean_ms": 1.828,
+            "p95_ms": 2.454,
+            "throughput": 547.1
+          },
+          "FP32_GPU_bs32": {
+            "mean_ms": 1.136,
+            "p95_ms": 1.253,
+            "throughput": 28169.3
+          }
+        }
+      },
+      "streaming_midconcat": {
+        "seed": 42,
+        "n_params": 36091,
+        "size_fp32_kb": 155.53,
+        "size_int8_kb": 98.03,
+        "oof_acc_fp32": 0.7476,
+        "oof_acc_int8": 0.7468,
+        "oof_f1_fp32": 0.7447,
+        "oof_f1_int8": 0.7439,
+        "oof_auc_fp32": 0.8925,
+        "oof_auc_int8": 0.8925,
+        "oof_pred_agreement": 0.996,
+        "oof_max_prob_diff": 0.05409,
+        "oof_mean_prob_diff": 0.00275,
+        "latencies": {
+          "FP32_CPU_bs1": {
+            "mean_ms": 0.69,
+            "p95_ms": 1.077,
+            "throughput": 1449.8
+          },
+          "FP32_CPU_bs32": {
+            "mean_ms": 0.918,
+            "p95_ms": 1.067,
+            "throughput": 34855.5
+          },
+          "INT8_CPU_bs1": {
+            "mean_ms": 1.312,
+            "p95_ms": 1.635,
+            "throughput": 762.2
+          },
+          "INT8_CPU_bs32": {
+            "mean_ms": 1.958,
+            "p95_ms": 2.753,
+            "throughput": 16344.4
+          },
+          "FP32_GPU_bs1": {
+            "mean_ms": 1.591,
+            "p95_ms": 2.443,
+            "throughput": 628.4
+          },
+          "FP32_GPU_bs32": {
+            "mean_ms": 1.138,
+            "p95_ms": 1.298,
+            "throughput": 28117.9
+          }
+        }
+      }
+    },
+    "active_sv_vs_game": {
+      "n_subjects": 28,
+      "sm_window_acc_3cls": 0.5833,
+      "sm_window_acc_2cls_sv_vs_game": 0.6357,
+      "sm_window_auc_sv_vs_game": 0.6894,
+      "participant_majvote_3cls_k": 17,
+      "participant_majvote_3cls_acc": 0.6071,
+      "participant_majvote_3cls_binom_p": 0.3449,
+      "participant_majvote_2cls_k": 19,
+      "participant_majvote_2cls_acc": 0.6786,
+      "participant_majvote_2cls_binom_p": 0.0872,
+      "n_subjects_below_50pct_sm_acc": 11,
+      "zero_acc_subjects": [
+        "sub-09",
+        "sub-15",
+        "sub-18",
+        "sub-19"
+      ],
+      "gaming_by_confounds": {
+        "hand_B_landscape_n": 6,
+        "hand_B_landscape_mean_acc": 0.7056,
+        "hand_R_portrait_n": 7,
+        "hand_R_portrait_mean_acc": 0.6714,
+        "audio_N_n": 7,
+        "audio_N_mean_acc": 0.781,
+        "audio_Y_n": 6,
+        "audio_Y_mean_acc": 0.5778,
+        "all_3_matched_to_SV_n": 2,
+        "all_3_matched_to_SV_mean_acc": 0.4,
+        "all_3_matched_subjects": [
+          "sub-16",
+          "sub-29"
+        ]
+      }
+    }
+  }
+}

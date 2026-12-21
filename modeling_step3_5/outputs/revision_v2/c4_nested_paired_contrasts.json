@@ -1,0 +1,26 @@
+{
+  "SV_vs_Game_N28 | C4 Post-hoc PV-Cal (All Off GF)": {
+    "delta_acc_vs_zeroshot": 0.0714,
+    "ci95": [
+      -0.0869,
+      0.2238
+    ],
+    "wilcoxon_p": 0.72637
+  },
+  "SV_vs_Game_N28 | C4 Post-hoc PV-Cal (Drop 7 Carryover)": {
+    "delta_acc_vs_zeroshot": 0.0619,
+    "ci95": [
+      -0.1024,
+      0.2131
+    ],
+    "wilcoxon_p": 0.67019
+  },
+  "SV_vs_Game_N28 | Causal SM-Win0 Calib (No PV)": {
+    "delta_acc_vs_zeroshot": -0.1718,
+    "ci95": [
+      -0.3605,
+      0.0159
+    ],
+    "wilcoxon_p": 0.10592
+  }
+}

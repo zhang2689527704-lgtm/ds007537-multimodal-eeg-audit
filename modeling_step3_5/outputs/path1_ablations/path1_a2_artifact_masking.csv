@@ -1,0 +1,17 @@
+scope,task,variant,oof_acc,oof_f1,oof_f1_sd,oof_auc,delta_acc_vs_raw_stream,delta_ci95_lo,delta_ci95_hi,wilcoxon_p_vs_raw_stream,fdr_q_vs_raw_stream
+EEG_Only,ThreeClass_PV_SV_Game,"Streaming Raw EEG (64ch x 5 bands, 39 Tab)",0.614,0.6102,0.0104,0.761,0.0,0.0,0.0,1.0,
+EEG_Only,ThreeClass_PV_SV_Game,"Streaming Pure Cortical-Core (45ch x 3 bands, 20 Tab)",0.573,0.5682,0.0103,0.7129,-0.041,-0.1074,0.0238,0.3304249602891348,0.45172
+EEG_Only,ThreeClass_PV_SV_Game,"Offline ICA Pure Cortical-Core (45ch x 3 bands, 20 Tab)",0.5037,0.4948,0.006,0.6319,-0.1103,-0.1865,-0.0373,0.02877820004448199,0.08633
+EEG_Only,ThreeClass_PV_SV_Game,"Offline ICA Full EEG (64ch x 5 bands, 39 Tab)",0.5423,0.5335,0.0075,0.6877,-0.0717,-0.1709,0.0122,0.18238497151211042,0.31266
+EEG_Only,Binary_SM_vs_PV,"Streaming Raw EEG (64ch x 5 bands, 39 Tab)",0.736,0.7204,0.0103,0.7941,0.0,0.0,0.0,1.0,
+EEG_Only,Binary_SM_vs_PV,"Streaming Pure Cortical-Core (45ch x 3 bands, 20 Tab)",0.7207,0.7095,0.0137,0.7785,-0.0153,-0.0615,0.0316,0.338792013044524,0.45172
+EEG_Only,Binary_SM_vs_PV,"Offline ICA Pure Cortical-Core (45ch x 3 bands, 20 Tab)",0.7378,0.7261,0.005,0.8056,0.0017,-0.0635,0.0647,0.9741215291538884,0.97412
+EEG_Only,Binary_SM_vs_PV,"Offline ICA Full EEG (64ch x 5 bands, 39 Tab)",0.7274,0.7117,0.0116,0.8148,-0.0086,-0.0681,0.0516,0.9545874007263131,0.97412
+GeoFree_Physio,ThreeClass_PV_SV_Game,"Streaming Raw EEG (64ch x 5 bands, 39 Tab)",0.6169,0.6134,0.0291,0.8073,0.0,0.0,0.0,1.0,
+GeoFree_Physio,ThreeClass_PV_SV_Game,"Streaming Pure Cortical-Core (45ch x 3 bands, 20 Tab)",0.5497,0.5471,0.0036,0.7474,-0.0672,-0.1204,-0.014,0.006871521295690263,0.03766
+GeoFree_Physio,ThreeClass_PV_SV_Game,"Offline ICA Pure Cortical-Core (45ch x 3 bands, 20 Tab)",0.528,0.5234,0.0098,0.7193,-0.0889,-0.1516,-0.0283,0.00822357568152612,0.03766
+GeoFree_Physio,ThreeClass_PV_SV_Game,"Offline ICA Full EEG (64ch x 5 bands, 39 Tab)",0.5392,0.527,0.0119,0.7731,-0.0778,-0.1333,-0.0238,0.00941472262209346,0.03766
+GeoFree_Physio,Binary_SM_vs_PV,"Streaming Raw EEG (64ch x 5 bands, 39 Tab)",0.7432,0.7273,0.0083,0.8289,0.0,0.0,0.0,1.0,
+GeoFree_Physio,Binary_SM_vs_PV,"Streaming Pure Cortical-Core (45ch x 3 bands, 20 Tab)",0.703,0.6867,0.0048,0.8079,-0.0402,-0.0817,-0.0002,0.0542399972822226,0.13018
+GeoFree_Physio,Binary_SM_vs_PV,"Offline ICA Pure Cortical-Core (45ch x 3 bands, 20 Tab)",0.7259,0.7092,0.0039,0.8166,-0.0173,-0.0691,0.0343,0.5887426207910029,0.70649
+GeoFree_Physio,Binary_SM_vs_PV,"Offline ICA Full EEG (64ch x 5 bands, 39 Tab)",0.7225,0.7066,0.0019,0.8325,-0.0207,-0.0635,0.0249,0.1355960343321521,0.27119

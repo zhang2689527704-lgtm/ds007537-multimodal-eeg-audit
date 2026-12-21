@@ -1,0 +1,21 @@
+task,family,config,oof_acc,oof_f1,oof_f1_sd,oof_auc,delta_acc_vs_step0,delta_ci95_lo,delta_ci95_hi,wilcoxon_p_vs_step0,fdr_q_vs_step0
+Binary_SM_vs_PV,Full,Step0: True Offline 22-d (with 3 Tobii I-VT),0.9356,0.9286,0.0112,0.981,0.0,0.0,0.0,1.0,
+Binary_SM_vs_PV,Full,Step1: Drop 3 Tobii I-VT (19-d Raw ET),0.9378,0.9311,0.0019,0.9848,0.0022,-0.0101,0.0151,0.8258798957624452,0.82879
+Binary_SM_vs_PV,Full,Step2: +StreamEEG (Non-ICA 1kHz EEG),0.9481,0.9425,0.0106,0.9861,0.0126,-0.0141,0.0484,0.4522533243780804,0.82879
+Binary_SM_vs_PV,Full,Step3: +StreamAuto (Full Streaming),0.9469,0.9411,0.008,0.9855,0.0114,-0.0151,0.0452,0.36261562657411595,0.82879
+Binary_SM_vs_PV,Full,Alt: True Offline + StreamAuto Only,0.9358,0.9287,0.013,0.9814,0.0002,-0.0027,0.0037,0.8110701293339075,0.82879
+Binary_SM_vs_PV,GeoFree,GeoFree Step0: True Offline 16-d (with I-VT),0.7346,0.7187,0.0023,0.8403,0.0,0.0,0.0,1.0,
+Binary_SM_vs_PV,GeoFree,GeoFree Step1: Drop 3 Tobii I-VT (13-d),0.7225,0.7066,0.0019,0.8325,-0.0121,-0.0244,0.0,0.0759488879235332,0.60759
+Binary_SM_vs_PV,GeoFree,GeoFree Step2: +StreamEEG (Non-ICA EEG),0.7286,0.7127,0.0063,0.8197,-0.0059,-0.0491,0.0365,0.6083546765877497,0.82879
+Binary_SM_vs_PV,GeoFree,GeoFree Step3: +StreamAuto (Full Stream GF),0.7432,0.7273,0.0083,0.8289,0.0086,-0.036,0.0536,0.8287871976791562,0.82879
+Binary_SM_vs_PV,GeoFree,GeoFree Alt: Drop I-VT + StreamAuto Only,0.7291,0.7142,0.0032,0.8386,-0.0054,-0.0205,0.0091,0.4838157494684848,0.82879
+ThreeClass_PV_SV_Game,Full,Step0: True Offline 22-d (with 3 Tobii I-VT),0.7029,0.698,0.0156,0.8575,0.0,0.0,0.0,1.0,
+ThreeClass_PV_SV_Game,Full,Step1: Drop 3 Tobii I-VT (19-d Raw ET),0.7209,0.7165,0.0201,0.8754,0.018,-0.0111,0.0455,0.1095109374886408,0.14601
+ThreeClass_PV_SV_Game,Full,Step2: +StreamEEG (Non-ICA 1kHz EEG),0.7601,0.7579,0.0193,0.9023,0.0571,-0.0013,0.1143,0.011600079494509705,0.01856
+ThreeClass_PV_SV_Game,Full,Step3: +StreamAuto (Full Streaming),0.7653,0.7633,0.017,0.9016,0.0624,0.0061,0.1161,0.008505716288386223,0.01856
+ThreeClass_PV_SV_Game,Full,Alt: True Offline + StreamAuto Only,0.7,0.6949,0.0149,0.8562,-0.0029,-0.0127,0.0071,0.31519040470346393,0.31519
+ThreeClass_PV_SV_Game,GeoFree,GeoFree Step0: True Offline 16-d (with I-VT),0.5275,0.5183,0.0115,0.7521,0.0,0.0,0.0,1.0,
+ThreeClass_PV_SV_Game,GeoFree,GeoFree Step1: Drop 3 Tobii I-VT (13-d),0.5392,0.527,0.0119,0.7731,0.0116,-0.0135,0.0354,0.22919545412246523,0.26194
+ThreeClass_PV_SV_Game,GeoFree,GeoFree Step2: +StreamEEG (Non-ICA EEG),0.6077,0.6029,0.0297,0.7993,0.0802,0.0304,0.1339,0.009928473533214828,0.01856
+ThreeClass_PV_SV_Game,GeoFree,GeoFree Step3: +StreamAuto (Full Stream GF),0.6169,0.6134,0.0291,0.8073,0.0894,0.0378,0.146,0.003462743233519643,0.01856
+ThreeClass_PV_SV_Game,GeoFree,GeoFree Alt: Drop I-VT + StreamAuto Only,0.5601,0.549,0.0175,0.781,0.0325,0.0082,0.0569,0.008138869437858028,0.01856

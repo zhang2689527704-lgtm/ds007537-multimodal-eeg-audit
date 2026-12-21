@@ -1,0 +1,77 @@
+{
+  "audit_version": "post_fix_v2",
+  "workspace": "f:\\A multimodal dataset of EEG",
+  "pre_fix_verdict": "FAIL",
+  "post_fix_verdict": "PASS_WITH_SCOPE_CAVEATS",
+  "cross_model_backend": "REVIEW_UNAVAILABLE",
+  "verification_method": "isolated_readonly_research_subagent_plus_deterministic_assertion_checks",
+  "leakage_detected": false,
+  "unused_imports_count": 0,
+  "syntax_warnings_count": 0,
+  "open_counts": {
+    "P0": 0,
+    "P1": 0,
+    "P2": 0
+  },
+  "closed_items": [
+    "P0-1", "P0-2", "P0-3a", "P0-3b", "P0-3c", "P0-4",
+    "P1-1", "P1-2", "P1-3", "P1-4", "P1-5", "P1-6", "P1-7", "P1-8", "P1-9",
+    "P2-1", "P2-2", "P2-3", "P2-4", "P2-5"
+  ],
+  "post_audit_polish_fixes_verified": [
+    "Fixed raw LaTeX escapes (\\rho, \\ge) and zero SyntaxWarning in analysis_step2/make_step2_figures.py",
+    "Replaced hardcoded +0.247 PV Alpha-Theta drift with CSV-driven +0.221 in step2_analysis_report.md",
+    "Reconciled IMU accel prose in step2_analysis_report.md (q=0.457 app_type; q=0.054 age due to sub-01..29 drift rho=-0.811) and audit_repro_report.md ([7.0, 13.0] m/s^2)",
+    "Synchronized all 30 analysis_step2/outputs/subject_cache/sub-*_windows.csv files with patched IMU/GSR bounds",
+    "Disclosed seed=42 single-seed OOF scope in Step 3/5 Section 4 (dynamically interpolated F1) and 3-seed ensemble scope in Section 3 / Fig 3.3",
+    "Updated Fig 5.1 Panel B subtitle and Section 5 prose to honestly note Reading saccades (31.8%) still map 56/60 (93.3%) windows to passive under fixed heuristic thresholds"
+  ],
+  "key_verified_metrics": {
+    "binary_loso_3seed_mean": {
+      "geom_only_f1": 0.9173,
+      "geom_only_auc": 0.9761,
+      "et_nogeom_f1": 0.6789,
+      "et_nogeom_auc": 0.7820,
+      "geofree_midconcat_f1": 0.7187,
+      "geofree_midconcat_auc": 0.8403,
+      "full_midconcat_primary_f1": 0.9286,
+      "full_midconcat_primary_auc": 0.9810,
+      "full_crossattn_interp_f1": 0.9188,
+      "clean_eeg_300uV_f1": 0.9231,
+      "streaming_causal_full_f1": 0.9411,
+      "streaming_causal_geofree_f1": 0.7273
+    },
+    "triclass_loso_3seed_mean": {
+      "geom_only_f1": 0.5955,
+      "geofree_midconcat_f1": 0.5183,
+      "geofree_midconcat_auc": 0.7521,
+      "full_midconcat_primary_f1": 0.6980,
+      "full_midconcat_primary_auc": 0.8575,
+      "full_crossattn_interp_f1": 0.6816,
+      "clean_eeg_300uV_f1": 0.6923,
+      "streaming_causal_full_f1": 0.7633,
+      "streaming_causal_geofree_f1": 0.6134,
+      "active_sv_vs_game_participant_majvote_2cls": "19/28 (67.9%, p=0.0872)"
+    },
+    "streaming_latency_and_oof_int8_seed42": {
+      "threaded_feature_extract_ms": 48.34,
+      "sequential_feature_extract_ms": 49.33,
+      "binary_fp32_cpu_ms": 0.604,
+      "binary_int8_cpu_ms": 1.418,
+      "binary_oof_f1_fp32_vs_int8": [0.9456, 0.9448],
+      "binary_oof_agreement": 0.9993,
+      "triclass_fp32_cpu_ms": 0.690,
+      "triclass_int8_cpu_ms": 1.312,
+      "triclass_oof_f1_fp32_vs_int8": [0.7447, 0.7439],
+      "triclass_oof_agreement": 0.9960,
+      "footprint_kb_fp32_to_int8": [155.53, 98.03]
+    }
+  },
+  "scope_caveats": [
+    "N=30 sample size limits subgroup statistical power (n<8 flagged) and precludes trait SAS/MPPUS regression above cohort mean baseline (R2 <= 0).",
+    "Fixed SM->PV session order introduces within-session physiological drift (documented via boundary sensitivity test).",
+    "Binary SM vs. PV accuracy is dominated by viewing geometry; transferable geometry-free physiology achieves AUC=0.840.",
+    "Active Gaming vs. Short-Video separation is confounded with hand/orientation/audio and is non-significant at participant level on pure physiology.",
+    "Step 5B 4-state mapping and feedback is an unvalidated conceptual prototype without online-learning ground truth."
+  ]
+}

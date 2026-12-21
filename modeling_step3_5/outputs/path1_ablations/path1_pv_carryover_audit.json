@@ -1,0 +1,79 @@
+{
+  "n_tested": 71,
+  "n_uncorrected_p_lt_005": 7,
+  "n_fdr_lt_005": 0,
+  "top_pv_carryover_features": [
+    {
+      "feature": "gsr_scr_count",
+      "sv_pv_mean": 0.8489,
+      "game_pv_mean": 0.4513,
+      "p_mwu": 0.00245,
+      "fdr_q": 0.08697
+    },
+    {
+      "feature": "gsr_scr_rate_per_min",
+      "sv_pv_mean": 2.5467,
+      "game_pv_mean": 1.3538,
+      "p_mwu": 0.00245,
+      "fdr_q": 0.08697
+    },
+    {
+      "feature": "eeg_logp_Theta",
+      "sv_pv_mean": -122.3782,
+      "game_pv_mean": -120.5006,
+      "p_mwu": 0.0166,
+      "fdr_q": 0.33388
+    },
+    {
+      "feature": "eeg_parietal_logp_Theta",
+      "sv_pv_mean": -122.8991,
+      "game_pv_mean": -120.9976,
+      "p_mwu": 0.01881,
+      "fdr_q": 0.33388
+    },
+    {
+      "feature": "eeg_temporal_logp_Theta",
+      "sv_pv_mean": -122.1726,
+      "game_pv_mean": -120.0834,
+      "p_mwu": 0.03038,
+      "fdr_q": 0.38725
+    },
+    {
+      "feature": "eeg_occipital_logp_Theta",
+      "sv_pv_mean": -119.4279,
+      "game_pv_mean": -117.8838,
+      "p_mwu": 0.03409,
+      "fdr_q": 0.38725
+    },
+    {
+      "feature": "eeg_parietal_logp_Alpha",
+      "sv_pv_mean": -121.9338,
+      "game_pv_mean": -119.3219,
+      "p_mwu": 0.03818,
+      "fdr_q": 0.38725
+    },
+    {
+      "feature": "eeg_parietal_logp_Beta",
+      "sv_pv_mean": -127.341,
+      "game_pv_mean": -125.7388,
+      "p_mwu": 0.05302,
+      "fdr_q": 0.46489
+    }
+  ],
+  "c4_direct_paired_off_gf_vs_str_gf": {
+    "delta_acc": 0.0246,
+    "ci95": [
+      -0.1087,
+      0.1655
+    ],
+    "wilcoxon_p": 0.85887
+  },
+  "c4_direct_paired_off_gf_vs_str_full": {
+    "delta_acc": 0.0659,
+    "ci95": [
+      -0.075,
+      0.2099
+    ],
+    "wilcoxon_p": 0.53373
+  }
+}

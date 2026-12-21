@@ -1,0 +1,17 @@
+experiment,config,n_subjects,n_win,oof_f1,oof_f1_sd,oof_auc,delta_acc_vs_off,ci95_lo,ci95_hi,wilcoxon_p_vs_off,majvote_k,majvote_acc,majvote_bal_acc,majvote_fisher_p,majvote_binom_p,perm_p_auc_1sided
+C2_Binary_NonSEVERE_N20,Offline Full Mid-Concat,20,900,0.92,0.0162,0.9742,0.0,0.0,0.0,1.0,,,,,,
+C2_Binary_NonSEVERE_N20,Streaming Full Mid-Concat,20,900,0.9115,0.0167,0.9748,-0.0085,-0.0293,0.0122,0.34485780095991736,,,,,,
+C2_Binary_NonSEVERE_N20,Offline GeoFree Mid-Concat,20,900,0.7158,0.0039,0.8119,0.0,0.0,0.0,1.0,,,,,,
+C2_Binary_NonSEVERE_N20,Streaming GeoFree Mid-Concat,20,900,0.7118,0.0132,0.7925,-0.0078,-0.0626,0.0389,0.6316576519666053,,,,,,
+C2_3Class_NonSEVERE_N19,Offline Full Mid-Concat,19,855,0.694,0.0135,0.8643,0.0,0.0,0.0,1.0,,,,,,
+C2_3Class_NonSEVERE_N19,Streaming Full Mid-Concat,19,855,0.6713,0.0282,0.8589,-0.0214,-0.1138,0.071,0.6474707129373445,,,,,,
+C2_3Class_NonSEVERE_N19,Offline GeoFree Mid-Concat,19,855,0.5757,0.0095,0.7714,0.0,0.0,0.0,1.0,,,,,,
+C2_3Class_NonSEVERE_N19,Streaming GeoFree Mid-Concat,19,855,0.5384,0.0259,0.7391,-0.0335,-0.1119,0.0507,0.24613691576742636,,,,,,
+C3_Matched_HandR_Portrait (15SV/7G),Offline Full Mid-Concat,22,660,0.4593,0.0216,0.4976,,,,,10.0,0.4545,0.4095,0.6478,0.8318,0.53846
+C3_Matched_HandR_Portrait (15SV/7G),Offline GeoFree Mid-Concat,22,660,0.4994,0.0009,0.5785,,,,,10.0,0.4545,0.3714,0.3501,0.8318,0.29271
+C3_Matched_HandR_Portrait (15SV/7G),Offline GeoFree + PV-Cal,22,660,0.675,0.0195,0.8095,,,,,17.0,0.7727,0.681,0.0766,0.0169,0.002
+C3_Matched_HandR_Portrait (15SV/7G),Streaming Full Mid-Concat,22,660,0.7867,0.0053,0.8676,,,,,20.0,0.9091,0.8952,0.0006,0.0001,0.001
+C3_Matched_AudioY (15SV/6G),Offline Full Mid-Concat,21,630,0.6081,0.0154,0.6592,,,,,15.0,0.7143,0.6,0.5439,0.0784,0.1039
+C3_Matched_AudioY (15SV/6G),Offline GeoFree Mid-Concat,21,630,0.6529,0.0216,0.6844,,,,,16.0,0.7619,0.6833,0.1146,0.0266,0.07193
+C3_Matched_AudioY (15SV/6G),Offline GeoFree + PV-Cal,21,630,0.6607,0.01,0.8254,,,,,17.0,0.8095,0.6667,0.0714,0.0072,0.001
+C3_Matched_AudioY (15SV/6G),Streaming Full Mid-Concat,21,630,0.6095,0.0243,0.6798,,,,,15.0,0.7143,0.6,0.5439,0.0784,0.08991

@@ -1,0 +1,78 @@
+{
+  "top_level_files": {
+    "dataset_description.json": true,
+    "README": true,
+    "participants.tsv": true,
+    "participants.json": true,
+    "LICENSE.txt": true,
+    "CHANGES": true,
+    "phenotype/sas.tsv": true,
+    "phenotype/sas.json": true,
+    "phenotype/mppus.tsv": true,
+    "phenotype/mppus.json": true,
+    "derivatives/et_annotation/dataset_description.json": true,
+    "README.md_exists": false
+  },
+  "n_participants": 30,
+  "age_mean": 25.1,
+  "age_sd": 3.4,
+  "age_min": 20,
+  "age_max": 33,
+  "sex_counts": {
+    "M": 20,
+    "F": 10
+  },
+  "app_type_counts": {
+    "S": 15,
+    "G": 13,
+    "R": 2
+  },
+  "hand_counts": {
+    "R": 24,
+    "B": 6
+  },
+  "audio_counts": {
+    "Y": 21,
+    "N": 9
+  },
+  "orientation_counts": {
+    "P": 24,
+    "L": 6
+  },
+  "participants_missing_cells": 0,
+  "sas": {
+    "n_rows": 30,
+    "n_items": 33,
+    "missing_cells": 0,
+    "cronbach_alpha": 0.9281,
+    "mean": 106.2,
+    "sd": 26.82,
+    "min": 36,
+    "max": 161,
+    "paper_ref": {
+      "cronbach_alpha": 0.928,
+      "mean": 106.2,
+      "sd": 26.8,
+      "min": 36,
+      "max": 161
+    }
+  },
+  "mppus": {
+    "n_rows": 30,
+    "n_items": 27,
+    "missing_cells": 0,
+    "cronbach_alpha": 0.8956,
+    "mean": 140.43,
+    "sd": 35.93,
+    "min": 72,
+    "max": 210,
+    "paper_ref": {
+      "cronbach_alpha": 0.741,
+      "mean": 135.4,
+      "sd": 34.2,
+      "min": 71,
+      "max": 201
+    }
+  },
+  "sas_mppus_pearson_r": 0.7766
+}

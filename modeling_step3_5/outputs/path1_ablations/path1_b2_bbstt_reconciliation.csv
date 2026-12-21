@@ -1,0 +1,121 @@
+win_len,cohort,task,config,split_mode,win_acc,win_f1,win_auc,majvote_k,majvote_acc,majvote_binom_p,majvote_bal_acc,majvote_fisher_p
+20s,BBSTT_N21 (14SV/7G),3Class_PV_SV_Game,Offline Full Mid-Concat,window_5fold,0.9894,0.989,0.9997,,,,,
+20s,BBSTT_N21 (14SV/7G),3Class_PV_SV_Game,Offline Full Mid-Concat,subject_group5fold,0.7228,0.7062,0.879,,,,,
+20s,BBSTT_N21 (14SV/7G),3Class_PV_SV_Game,Offline Full Mid-Concat,subject_loso,0.7217,0.708,0.881,,,,,
+20s,BBSTT_N21 (14SV/7G),3Class_PV_SV_Game,Streaming Full Mid-Concat,window_5fold,0.9884,0.9876,0.9996,,,,,
+20s,BBSTT_N21 (14SV/7G),3Class_PV_SV_Game,Streaming Full Mid-Concat,subject_group5fold,0.7534,0.7282,0.8907,,,,,
+20s,BBSTT_N21 (14SV/7G),3Class_PV_SV_Game,Streaming Full Mid-Concat,subject_loso,0.7376,0.7162,0.8799,,,,,
+20s,BBSTT_N21 (14SV/7G),3Class_PV_SV_Game,Streaming Full BBSTT-CrossAttn,window_5fold,0.9884,0.9879,0.9994,,,,,
+20s,BBSTT_N21 (14SV/7G),3Class_PV_SV_Game,Streaming Full BBSTT-CrossAttn,subject_group5fold,0.7598,0.7314,0.8833,,,,,
+20s,BBSTT_N21 (14SV/7G),3Class_PV_SV_Game,Streaming Full BBSTT-CrossAttn,subject_loso,0.727,0.7055,0.8694,,,,,
+20s,BBSTT_N21 (14SV/7G),3Class_PV_SV_Game,Offline GeoFree Mid-Concat,window_5fold,0.9661,0.9679,0.9966,,,,,
+20s,BBSTT_N21 (14SV/7G),3Class_PV_SV_Game,Offline GeoFree Mid-Concat,subject_group5fold,0.6286,0.6303,0.8359,,,,,
+20s,BBSTT_N21 (14SV/7G),3Class_PV_SV_Game,Offline GeoFree Mid-Concat,subject_loso,0.6508,0.6477,0.8552,,,,,
+20s,BBSTT_N21 (14SV/7G),Binary_SV_vs_Game,Offline Full Mid-Concat,window_5fold,0.9968,0.9964,1.0,21.0,1.0,0.0,,
+20s,BBSTT_N21 (14SV/7G),Binary_SV_vs_Game,Offline Full Mid-Concat,subject_group5fold,0.6968,0.6695,0.7641,16.0,0.7619,0.0266,,
+20s,BBSTT_N21 (14SV/7G),Binary_SV_vs_Game,Offline Full Mid-Concat,subject_loso,0.727,0.6964,0.8009,17.0,0.8095,0.0072,,
+20s,BBSTT_N21 (14SV/7G),Binary_SV_vs_Game,Streaming Full Mid-Concat,window_5fold,0.9921,0.9911,0.9998,21.0,1.0,0.0,,
+20s,BBSTT_N21 (14SV/7G),Binary_SV_vs_Game,Streaming Full Mid-Concat,subject_group5fold,0.7048,0.6671,0.7334,16.0,0.7619,0.0266,,
+20s,BBSTT_N21 (14SV/7G),Binary_SV_vs_Game,Streaming Full Mid-Concat,subject_loso,0.6952,0.6571,0.7494,15.0,0.7143,0.0784,,
+20s,BBSTT_N21 (14SV/7G),Binary_SV_vs_Game,Streaming Full BBSTT-CrossAttn,window_5fold,0.9952,0.9946,0.9998,21.0,1.0,0.0,,
+20s,BBSTT_N21 (14SV/7G),Binary_SV_vs_Game,Streaming Full BBSTT-CrossAttn,subject_group5fold,0.7238,0.6862,0.7696,16.0,0.7619,0.0266,,
+20s,BBSTT_N21 (14SV/7G),Binary_SV_vs_Game,Streaming Full BBSTT-CrossAttn,subject_loso,0.7175,0.6782,0.8034,15.0,0.7143,0.0784,,
+20s,BBSTT_N21 (14SV/7G),Binary_SV_vs_Game,Offline GeoFree Mid-Concat,window_5fold,0.9984,0.9982,0.9999,21.0,1.0,0.0,,
+20s,BBSTT_N21 (14SV/7G),Binary_SV_vs_Game,Offline GeoFree Mid-Concat,subject_group5fold,0.7143,0.6907,0.7798,16.0,0.7619,0.0266,,
+20s,BBSTT_N21 (14SV/7G),Binary_SV_vs_Game,Offline GeoFree Mid-Concat,subject_loso,0.7635,0.7427,0.8435,17.0,0.8095,0.0072,,
+20s,Full_N28 (15SV/13G),3Class_PV_SV_Game,Offline Full Mid-Concat,window_5fold,0.9897,0.9897,0.9991,,,,,
+20s,Full_N28 (15SV/13G),3Class_PV_SV_Game,Offline Full Mid-Concat,subject_group5fold,0.6786,0.6719,0.8425,,,,,
+20s,Full_N28 (15SV/13G),3Class_PV_SV_Game,Offline Full Mid-Concat,subject_loso,0.7056,0.7004,0.8488,,,,,
+20s,Full_N28 (15SV/13G),3Class_PV_SV_Game,Streaming Full Mid-Concat,window_5fold,0.9833,0.9834,0.9992,,,,,
+20s,Full_N28 (15SV/13G),3Class_PV_SV_Game,Streaming Full Mid-Concat,subject_group5fold,0.7548,0.7533,0.9104,,,,,
+20s,Full_N28 (15SV/13G),3Class_PV_SV_Game,Streaming Full Mid-Concat,subject_loso,0.7476,0.7447,0.8925,,,,,
+20s,Full_N28 (15SV/13G),3Class_PV_SV_Game,Streaming Full BBSTT-CrossAttn,window_5fold,0.9825,0.9825,0.9991,,,,,
+20s,Full_N28 (15SV/13G),3Class_PV_SV_Game,Streaming Full BBSTT-CrossAttn,subject_group5fold,0.7492,0.7477,0.9076,,,,,
+20s,Full_N28 (15SV/13G),3Class_PV_SV_Game,Streaming Full BBSTT-CrossAttn,subject_loso,0.7246,0.7214,0.8892,,,,,
+20s,Full_N28 (15SV/13G),3Class_PV_SV_Game,Offline GeoFree Mid-Concat,window_5fold,0.9556,0.9557,0.9948,,,,,
+20s,Full_N28 (15SV/13G),3Class_PV_SV_Game,Offline GeoFree Mid-Concat,subject_group5fold,0.5286,0.5144,0.745,,,,,
+20s,Full_N28 (15SV/13G),3Class_PV_SV_Game,Offline GeoFree Mid-Concat,subject_loso,0.5183,0.5087,0.7414,,,,,
+20s,Full_N28 (15SV/13G),Binary_SV_vs_Game,Offline Full Mid-Concat,window_5fold,0.9976,0.9976,0.9998,28.0,1.0,0.0,,
+20s,Full_N28 (15SV/13G),Binary_SV_vs_Game,Offline Full Mid-Concat,subject_group5fold,0.5738,0.5733,0.5857,18.0,0.6429,0.1849,,
+20s,Full_N28 (15SV/13G),Binary_SV_vs_Game,Offline Full Mid-Concat,subject_loso,0.5881,0.5879,0.6301,17.0,0.6071,0.3449,,
+20s,Full_N28 (15SV/13G),Binary_SV_vs_Game,Streaming Full Mid-Concat,window_5fold,0.9917,0.9916,0.9997,28.0,1.0,0.0,,
+20s,Full_N28 (15SV/13G),Binary_SV_vs_Game,Streaming Full Mid-Concat,subject_group5fold,0.6464,0.6462,0.7627,20.0,0.7143,0.0357,,
+20s,Full_N28 (15SV/13G),Binary_SV_vs_Game,Streaming Full Mid-Concat,subject_loso,0.6619,0.6616,0.728,19.0,0.6786,0.0872,,
+20s,Full_N28 (15SV/13G),Binary_SV_vs_Game,Streaming Full BBSTT-CrossAttn,window_5fold,0.9917,0.9916,0.9995,28.0,1.0,0.0,,
+20s,Full_N28 (15SV/13G),Binary_SV_vs_Game,Streaming Full BBSTT-CrossAttn,subject_group5fold,0.6726,0.6725,0.7656,19.0,0.6786,0.0872,,
+20s,Full_N28 (15SV/13G),Binary_SV_vs_Game,Streaming Full BBSTT-CrossAttn,subject_loso,0.6548,0.6543,0.734,17.0,0.6071,0.3449,,
+20s,Full_N28 (15SV/13G),Binary_SV_vs_Game,Offline GeoFree Mid-Concat,window_5fold,0.9905,0.9904,0.9998,28.0,1.0,0.0,,
+20s,Full_N28 (15SV/13G),Binary_SV_vs_Game,Offline GeoFree Mid-Concat,subject_group5fold,0.6083,0.6083,0.7001,20.0,0.7143,0.0357,,
+20s,Full_N28 (15SV/13G),Binary_SV_vs_Game,Offline GeoFree Mid-Concat,subject_loso,0.6798,0.6791,0.7255,21.0,0.75,0.0125,,
+1s,BBSTT_N21 (14SV/7G),3Class_PV_SV_Game,1s Non-ICA Full (LogReg),window_5fold,0.9884,0.9889,0.9994,,,,,
+1s,BBSTT_N21 (14SV/7G),3Class_PV_SV_Game,1s Non-ICA Full (LogReg),subject_group5fold,0.7041,0.6842,0.8568,,,,,
+1s,BBSTT_N21 (14SV/7G),3Class_PV_SV_Game,1s Non-ICA Full (LogReg),subject_loso,0.7129,0.6924,0.8803,,,,,
+1s,BBSTT_N21 (14SV/7G),3Class_PV_SV_Game,1s Non-ICA GeoFree (LogReg),window_5fold,0.9603,0.9626,0.9957,,,,,
+1s,BBSTT_N21 (14SV/7G),3Class_PV_SV_Game,1s Non-ICA GeoFree (LogReg),subject_group5fold,0.61,0.6071,0.7624,,,,,
+1s,BBSTT_N21 (14SV/7G),3Class_PV_SV_Game,1s Non-ICA GeoFree (LogReg),subject_loso,0.615,0.6066,0.7824,,,,,
+1s,BBSTT_N21 (14SV/7G),3Class_PV_SV_Game,1s Cortical-Core GeoFree (LogReg),window_5fold,0.8797,0.885,0.9702,,,,,
+1s,BBSTT_N21 (14SV/7G),3Class_PV_SV_Game,1s Cortical-Core GeoFree (LogReg),subject_group5fold,0.5442,0.5357,0.6937,,,,,
+1s,BBSTT_N21 (14SV/7G),3Class_PV_SV_Game,1s Cortical-Core GeoFree (LogReg),subject_loso,0.5415,0.5305,0.6998,,,,,
+1s,BBSTT_N21 (14SV/7G),Binary_SV_vs_Game,1s Non-ICA Full (LogReg),window_5fold,0.9985,0.9983,1.0,21.0,1.0,0.0,1.0,0.0
+1s,BBSTT_N21 (14SV/7G),Binary_SV_vs_Game,1s Non-ICA Full (LogReg),subject_group5fold,0.7156,0.6546,0.7066,17.0,0.8095,0.0072,0.75,0.0251
+1s,BBSTT_N21 (14SV/7G),Binary_SV_vs_Game,1s Non-ICA Full (LogReg),subject_loso,0.6725,0.6172,0.6942,16.0,0.7619,0.0266,0.7143,0.1196
+1s,BBSTT_N21 (14SV/7G),Binary_SV_vs_Game,1s Non-ICA GeoFree (LogReg),window_5fold,0.9984,0.9982,1.0,21.0,1.0,0.0,1.0,0.0
+1s,BBSTT_N21 (14SV/7G),Binary_SV_vs_Game,1s Non-ICA GeoFree (LogReg),subject_group5fold,0.7137,0.6578,0.7002,16.0,0.7619,0.0266,0.6786,0.0877
+1s,BBSTT_N21 (14SV/7G),Binary_SV_vs_Game,1s Non-ICA GeoFree (LogReg),subject_loso,0.6676,0.6148,0.6753,15.0,0.7143,0.0784,0.6429,0.28
+1s,BBSTT_N21 (14SV/7G),Binary_SV_vs_Game,1s Cortical-Core GeoFree (LogReg),window_5fold,0.9864,0.9848,0.999,21.0,1.0,0.0,1.0,0.0
+1s,BBSTT_N21 (14SV/7G),Binary_SV_vs_Game,1s Cortical-Core GeoFree (LogReg),subject_group5fold,0.7175,0.669,0.7134,17.0,0.8095,0.0072,0.75,0.0251
+1s,BBSTT_N21 (14SV/7G),Binary_SV_vs_Game,1s Cortical-Core GeoFree (LogReg),subject_loso,0.6806,0.6314,0.6845,15.0,0.7143,0.0784,0.6429,0.28
+1s,Full_N28 (15SV/13G),3Class_PV_SV_Game,1s Non-ICA Full (LogReg),window_5fold,0.9817,0.9818,0.9988,,,,,
+1s,Full_N28 (15SV/13G),3Class_PV_SV_Game,1s Non-ICA Full (LogReg),subject_group5fold,0.7127,0.7098,0.8771,,,,,
+1s,Full_N28 (15SV/13G),3Class_PV_SV_Game,1s Non-ICA Full (LogReg),subject_loso,0.7227,0.7191,0.8936,,,,,
+1s,Full_N28 (15SV/13G),3Class_PV_SV_Game,1s Non-ICA GeoFree (LogReg),window_5fold,0.9446,0.9447,0.9925,,,,,
+1s,Full_N28 (15SV/13G),3Class_PV_SV_Game,1s Non-ICA GeoFree (LogReg),subject_group5fold,0.5985,0.5967,0.7673,,,,,
+1s,Full_N28 (15SV/13G),3Class_PV_SV_Game,1s Non-ICA GeoFree (LogReg),subject_loso,0.6132,0.6117,0.7971,,,,,
+1s,Full_N28 (15SV/13G),3Class_PV_SV_Game,1s Cortical-Core GeoFree (LogReg),window_5fold,0.8526,0.8529,0.9593,,,,,
+1s,Full_N28 (15SV/13G),3Class_PV_SV_Game,1s Cortical-Core GeoFree (LogReg),subject_group5fold,0.5604,0.5586,0.727,,,,,
+1s,Full_N28 (15SV/13G),3Class_PV_SV_Game,1s Cortical-Core GeoFree (LogReg),subject_loso,0.5811,0.5787,0.7476,,,,,
+1s,Full_N28 (15SV/13G),Binary_SV_vs_Game,1s Non-ICA Full (LogReg),window_5fold,0.9958,0.9958,0.9998,28.0,1.0,0.0,1.0,0.0
+1s,Full_N28 (15SV/13G),Binary_SV_vs_Game,1s Non-ICA Full (LogReg),subject_group5fold,0.7392,0.7358,0.7998,25.0,0.8929,0.0,0.8897,0.0001
+1s,Full_N28 (15SV/13G),Binary_SV_vs_Game,1s Non-ICA Full (LogReg),subject_loso,0.703,0.7009,0.7919,22.0,0.7857,0.0037,0.7846,0.0067
+1s,Full_N28 (15SV/13G),Binary_SV_vs_Game,1s Non-ICA GeoFree (LogReg),window_5fold,0.9948,0.9947,0.9998,28.0,1.0,0.0,1.0,0.0
+1s,Full_N28 (15SV/13G),Binary_SV_vs_Game,1s Non-ICA GeoFree (LogReg),subject_group5fold,0.741,0.7373,0.7998,24.0,0.8571,0.0002,0.8564,0.0004
+1s,Full_N28 (15SV/13G),Binary_SV_vs_Game,1s Non-ICA GeoFree (LogReg),subject_loso,0.7019,0.6989,0.7888,20.0,0.7143,0.0357,0.7026,0.0418
+1s,Full_N28 (15SV/13G),Binary_SV_vs_Game,1s Cortical-Core GeoFree (LogReg),window_5fold,0.9654,0.9653,0.9944,28.0,1.0,0.0,1.0,0.0
+1s,Full_N28 (15SV/13G),Binary_SV_vs_Game,1s Cortical-Core GeoFree (LogReg),subject_group5fold,0.6957,0.6939,0.74,22.0,0.7857,0.0037,0.7795,0.0056
+1s,Full_N28 (15SV/13G),Binary_SV_vs_Game,1s Cortical-Core GeoFree (LogReg),subject_loso,0.6739,0.6709,0.732,20.0,0.7143,0.0357,0.7128,0.0557
+20s,BBSTT_N21 (14SV/7G),3Class_PV_SV_Game,20s Non-ICA Full (LogReg),window_5fold,0.9979,0.9978,0.9989,,,,,
+20s,BBSTT_N21 (14SV/7G),3Class_PV_SV_Game,20s Non-ICA Full (LogReg),subject_group5fold,0.6582,0.6243,0.8348,,,,,
+20s,BBSTT_N21 (14SV/7G),3Class_PV_SV_Game,20s Non-ICA Full (LogReg),subject_loso,0.6497,0.6051,0.831,,,,,
+20s,BBSTT_N21 (14SV/7G),3Class_PV_SV_Game,20s Non-ICA GeoFree (LogReg),window_5fold,0.9915,0.9922,0.9988,,,,,
+20s,BBSTT_N21 (14SV/7G),3Class_PV_SV_Game,20s Non-ICA GeoFree (LogReg),subject_group5fold,0.6116,0.5883,0.7689,,,,,
+20s,BBSTT_N21 (14SV/7G),3Class_PV_SV_Game,20s Non-ICA GeoFree (LogReg),subject_loso,0.5672,0.5387,0.7691,,,,,
+20s,BBSTT_N21 (14SV/7G),3Class_PV_SV_Game,20s Offline GeoFree (LogReg),window_5fold,0.9503,0.9508,0.9936,,,,,
+20s,BBSTT_N21 (14SV/7G),3Class_PV_SV_Game,20s Offline GeoFree (LogReg),subject_group5fold,0.7407,0.733,0.8773,,,,,
+20s,BBSTT_N21 (14SV/7G),3Class_PV_SV_Game,20s Offline GeoFree (LogReg),subject_loso,0.6921,0.6852,0.8647,,,,,
+20s,BBSTT_N21 (14SV/7G),Binary_SV_vs_Game,20s Non-ICA Full (LogReg),window_5fold,1.0,1.0,1.0,21.0,1.0,0.0,1.0,0.0
+20s,BBSTT_N21 (14SV/7G),Binary_SV_vs_Game,20s Non-ICA Full (LogReg),subject_group5fold,0.6905,0.6343,0.6687,16.0,0.7619,0.0266,0.7143,0.1196
+20s,BBSTT_N21 (14SV/7G),Binary_SV_vs_Game,20s Non-ICA Full (LogReg),subject_loso,0.6825,0.6044,0.6597,14.0,0.6667,0.1892,0.5714,0.5743
+20s,BBSTT_N21 (14SV/7G),Binary_SV_vs_Game,20s Non-ICA GeoFree (LogReg),window_5fold,0.9984,0.9982,1.0,21.0,1.0,0.0,1.0,0.0
+20s,BBSTT_N21 (14SV/7G),Binary_SV_vs_Game,20s Non-ICA GeoFree (LogReg),subject_group5fold,0.6873,0.626,0.6557,15.0,0.7143,0.0784,0.6429,0.28
+20s,BBSTT_N21 (14SV/7G),Binary_SV_vs_Game,20s Non-ICA GeoFree (LogReg),subject_loso,0.6825,0.6058,0.6371,14.0,0.6667,0.1892,0.5714,0.5743
+20s,BBSTT_N21 (14SV/7G),Binary_SV_vs_Game,20s Offline GeoFree (LogReg),window_5fold,0.9905,0.9893,0.9995,21.0,1.0,0.0,1.0,0.0
+20s,BBSTT_N21 (14SV/7G),Binary_SV_vs_Game,20s Offline GeoFree (LogReg),subject_group5fold,0.7556,0.7425,0.8223,17.0,0.8095,0.0072,0.8214,0.0158
+20s,BBSTT_N21 (14SV/7G),Binary_SV_vs_Game,20s Offline GeoFree (LogReg),subject_loso,0.7873,0.7722,0.8602,17.0,0.8095,0.0072,0.8214,0.0158
+20s,Full_N28 (15SV/13G),3Class_PV_SV_Game,20s Non-ICA Full (LogReg),window_5fold,0.9976,0.9976,0.9999,,,,,
+20s,Full_N28 (15SV/13G),3Class_PV_SV_Game,20s Non-ICA Full (LogReg),subject_group5fold,0.7167,0.7143,0.8817,,,,,
+20s,Full_N28 (15SV/13G),3Class_PV_SV_Game,20s Non-ICA Full (LogReg),subject_loso,0.696,0.6893,0.8747,,,,,
+20s,Full_N28 (15SV/13G),3Class_PV_SV_Game,20s Non-ICA GeoFree (LogReg),window_5fold,0.9921,0.9922,0.9992,,,,,
+20s,Full_N28 (15SV/13G),3Class_PV_SV_Game,20s Non-ICA GeoFree (LogReg),subject_group5fold,0.6437,0.643,0.807,,,,,
+20s,Full_N28 (15SV/13G),3Class_PV_SV_Game,20s Non-ICA GeoFree (LogReg),subject_loso,0.6278,0.6241,0.8144,,,,,
+20s,Full_N28 (15SV/13G),3Class_PV_SV_Game,20s Offline GeoFree (LogReg),window_5fold,0.896,0.8967,0.978,,,,,
+20s,Full_N28 (15SV/13G),3Class_PV_SV_Game,20s Offline GeoFree (LogReg),subject_group5fold,0.6167,0.6137,0.7854,,,,,
+20s,Full_N28 (15SV/13G),3Class_PV_SV_Game,20s Offline GeoFree (LogReg),subject_loso,0.6008,0.5977,0.7815,,,,,
+20s,Full_N28 (15SV/13G),Binary_SV_vs_Game,20s Non-ICA Full (LogReg),window_5fold,1.0,1.0,1.0,28.0,1.0,0.0,1.0,0.0
+20s,Full_N28 (15SV/13G),Binary_SV_vs_Game,20s Non-ICA Full (LogReg),subject_group5fold,0.706,0.7042,0.7457,21.0,0.75,0.0125,0.7462,0.02
+20s,Full_N28 (15SV/13G),Binary_SV_vs_Game,20s Non-ICA Full (LogReg),subject_loso,0.6321,0.632,0.6983,19.0,0.6786,0.0872,0.6795,0.1283
+20s,Full_N28 (15SV/13G),Binary_SV_vs_Game,20s Non-ICA GeoFree (LogReg),window_5fold,0.9988,0.9988,1.0,28.0,1.0,0.0,1.0,0.0
+20s,Full_N28 (15SV/13G),Binary_SV_vs_Game,20s Non-ICA GeoFree (LogReg),subject_group5fold,0.7095,0.7077,0.7544,21.0,0.75,0.0125,0.7462,0.02
+20s,Full_N28 (15SV/13G),Binary_SV_vs_Game,20s Non-ICA GeoFree (LogReg),subject_loso,0.6488,0.6487,0.7108,20.0,0.7143,0.0357,0.7179,0.0296
+20s,Full_N28 (15SV/13G),Binary_SV_vs_Game,20s Offline GeoFree (LogReg),window_5fold,0.9488,0.9484,0.9888,28.0,1.0,0.0,1.0,0.0
+20s,Full_N28 (15SV/13G),Binary_SV_vs_Game,20s Offline GeoFree (LogReg),subject_group5fold,0.6536,0.6536,0.6823,20.0,0.7143,0.0357,0.7179,0.0296
+20s,Full_N28 (15SV/13G),Binary_SV_vs_Game,20s Offline GeoFree (LogReg),subject_loso,0.6583,0.6583,0.7151,18.0,0.6429,0.1849,0.6462,0.1513

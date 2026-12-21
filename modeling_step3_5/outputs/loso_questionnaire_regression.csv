@@ -1,0 +1,43 @@
+target,feature_set,model,n,loo_mae,loo_rmse,loo_pred_r2,loo_spearman_rho,cv5x5_mae,cv5x5_pred_r2,cv5x5_spearman_rho,note
+sas_total,Baseline (Fold Mean),MeanBaseline,30,20.18,27.28,-0.0702,-1.0,20.02,-0.0603,-0.2861,LOO fold mean is mathematically anti-correlated (rho=-1.0) with y_i
+sas_total,EEG only,RidgeCV,30,20.23,27.4,-0.0798,-0.9708,20.93,-0.1725,-0.3421,LOO mean-shrinkage artifact
+sas_total,EEG only,ElasticNetCV,30,20.46,27.93,-0.1215,-0.9987,20.75,-0.1514,-0.2978,LOO mean-shrinkage artifact
+sas_total,EEG only,SVR_RBF,30,20.02,27.28,-0.0704,-0.2228,20.19,-0.0692,-0.1616,
+sas_total,EEG only,RandomForest,30,22.63,30.63,-0.3485,-0.4062,22.43,-0.2801,-0.1852,
+sas_total,ET+IMU only,RidgeCV,30,20.48,28.07,-0.1329,-0.9849,20.59,-0.1365,-0.3247,LOO mean-shrinkage artifact
+sas_total,ET+IMU only,ElasticNetCV,30,20.77,28.25,-0.1476,-0.924,20.5,-0.126,-0.2893,LOO mean-shrinkage artifact
+sas_total,ET+IMU only,SVR_RBF,30,20.95,28.56,-0.173,-0.4456,20.37,-0.1167,-0.2483,
+sas_total,ET+IMU only,RandomForest,30,22.52,29.99,-0.2931,-0.3314,22.75,-0.3295,-0.3071,
+sas_total,PPG+GSR only,RidgeCV,30,20.57,28.32,-0.1532,-0.994,20.71,-0.1376,-0.3421,LOO mean-shrinkage artifact
+sas_total,PPG+GSR only,ElasticNetCV,30,23.31,31.31,-0.4094,-0.9052,22.95,-0.364,-0.2849,LOO mean-shrinkage artifact
+sas_total,PPG+GSR only,SVR_RBF,30,20.8,28.13,-0.1376,-0.3797,21.09,-0.1329,-0.3436,
+sas_total,PPG+GSR only,RandomForest,30,22.3,29.7,-0.2682,-0.2762,22.34,-0.243,-0.1795,
+sas_total,All Physio (EEG+ET+Auto),RidgeCV,30,21.45,31.13,-0.3937,-0.9742,21.0,-0.2312,-0.3564,LOO mean-shrinkage artifact
+sas_total,All Physio (EEG+ET+Auto),ElasticNetCV,30,21.27,30.35,-0.3242,-0.9987,21.37,-0.2873,-0.3253,LOO mean-shrinkage artifact
+sas_total,All Physio (EEG+ET+Auto),SVR_RBF,30,20.49,28.0,-0.1271,-0.5555,20.44,-0.1092,-0.3894,
+sas_total,All Physio (EEG+ET+Auto),RandomForest,30,23.17,31.18,-0.3982,-0.6265,22.99,-0.3467,-0.4099,
+sas_total,All Physio + Gestures,RidgeCV,30,21.49,31.28,-0.4068,-0.9766,21.07,-0.2373,-0.3723,LOO mean-shrinkage artifact
+sas_total,All Physio + Gestures,ElasticNetCV,30,21.19,30.1,-0.3031,-0.9987,21.23,-0.2471,-0.3113,LOO mean-shrinkage artifact
+sas_total,All Physio + Gestures,SVR_RBF,30,20.73,28.25,-0.1479,-0.6715,20.59,-0.1223,-0.439,
+sas_total,All Physio + Gestures,RandomForest,30,23.12,31.31,-0.4098,-0.5885,23.27,-0.3779,-0.4505,
+mppus_total,Baseline (Fold Mean),MeanBaseline,30,30.21,36.55,-0.0702,-1.0,29.57,-0.0481,-0.226,LOO fold mean is mathematically anti-correlated (rho=-1.0) with y_i
+mppus_total,EEG only,RidgeCV,30,33.16,40.85,-0.337,0.012,30.8,-0.0653,0.1527,
+mppus_total,EEG only,ElasticNetCV,30,30.14,36.26,-0.0534,0.0085,29.59,-0.0099,0.0865,
+mppus_total,EEG only,SVR_RBF,30,30.85,36.28,-0.0547,-0.2309,30.23,-0.031,-0.0604,
+mppus_total,EEG only,RandomForest,30,29.4,35.67,-0.0195,0.1391,28.86,0.0291,0.2385,
+mppus_total,ET+IMU only,RidgeCV,30,32.12,40.23,-0.297,-0.9799,30.76,-0.1962,-0.22,LOO mean-shrinkage artifact
+mppus_total,ET+IMU only,ElasticNetCV,30,31.81,39.04,-0.221,-0.8659,30.49,-0.161,-0.2204,LOO mean-shrinkage artifact
+mppus_total,ET+IMU only,SVR_RBF,30,31.48,37.82,-0.1461,-0.5694,30.15,-0.0761,-0.2179,
+mppus_total,ET+IMU only,RandomForest,30,31.76,38.21,-0.1697,-0.0365,31.6,-0.1547,0.0018,
+mppus_total,PPG+GSR only,RidgeCV,30,30.28,36.63,-0.075,-0.9963,31.35,-0.1984,-0.3332,LOO mean-shrinkage artifact
+mppus_total,PPG+GSR only,ElasticNetCV,30,30.77,36.99,-0.0964,-0.984,32.21,-0.261,-0.3322,LOO mean-shrinkage artifact
+mppus_total,PPG+GSR only,SVR_RBF,30,31.47,38.04,-0.1595,-0.6504,30.75,-0.1203,-0.302,
+mppus_total,PPG+GSR only,RandomForest,30,33.03,40.14,-0.291,-0.2528,32.57,-0.2469,-0.1763,
+mppus_total,All Physio (EEG+ET+Auto),RidgeCV,30,34.24,45.02,-0.6241,-0.4732,31.36,-0.2043,-0.1467,
+mppus_total,All Physio (EEG+ET+Auto),ElasticNetCV,30,32.4,38.92,-0.2136,-0.785,30.95,-0.1621,-0.1611,LOO mean-shrinkage artifact
+mppus_total,All Physio (EEG+ET+Auto),SVR_RBF,30,31.42,37.25,-0.1115,-0.5736,30.17,-0.0523,-0.1905,
+mppus_total,All Physio (EEG+ET+Auto),RandomForest,30,30.01,36.69,-0.0783,0.0461,29.73,-0.0421,0.1119,
+mppus_total,All Physio + Gestures,RidgeCV,30,31.98,38.33,-0.1772,-0.5298,31.5,-0.2002,-0.1609,
+mppus_total,All Physio + Gestures,ElasticNetCV,30,32.27,38.66,-0.1973,-0.7843,31.04,-0.1682,-0.1862,LOO mean-shrinkage artifact
+mppus_total,All Physio + Gestures,SVR_RBF,30,31.47,37.24,-0.1113,-0.6152,30.28,-0.057,-0.2342,
+mppus_total,All Physio + Gestures,RandomForest,30,30.31,37.04,-0.0993,0.028,29.97,-0.0601,0.0939,

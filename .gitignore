@@ -1,0 +1,58 @@
+# Secrets & local configuration (NEVER commit root API key file!)
+/config.py
+.env
+*.key
+*.pem
+
+# Raw OpenNeuro BIDS dataset & third-party clones/documents
+ds007537/
+ecf-natural-smartphone-neurophysiology/
+s41597-026-08615-z_reference.pdf
+2026.05.03.722573v1.full.pdf
+分析要点*.docx
+
+# Reports, figures & review logs (kept locally only; excluded from GitHub)
+final_report/
+refine-logs/
+EXPERIMENT_AUDIT.md
+**/*_report.md
+modeling_step3_5/outputs/expert_review_cases.md
+*.png
+*.jpg
+*.jpeg
+*.svg
+*.pdf
+*.eps
+*.ai
+
+# Large intermediate binary caches & raw physiological files
+*.npz
+*.npy
+*.eeg
+*.vhdr
+*.vmrk
+*.tsv.gz
+analysis_step2/outputs/subject_cache/
+
+# Python & LaTeX build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.bbl
+*.blg
+*.nav
+*.snm
+
+# OS / Editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,25 @@
+regime,task,model,oof_acc,oof_f1,oof_f1_sd,oof_auc,diff_vs_nn,ci95_lo,ci95_hi,wilcoxon_p_vs_nn,fdr_q_vs_nn
+Offline GeoFree,Binary_SM_vs_PV,FastMMNet (Mid-Concat),0.7346,0.7187,0.0023,0.8403,0.0,0.0,0.0,1.0,
+Offline GeoFree,Binary_SM_vs_PV,LogReg,0.7778,0.7614,0.0,0.8538,0.0432,-0.0138,0.1003,0.13009210746984584,0.38417
+Offline GeoFree,Binary_SM_vs_PV,RandomForest,0.7726,0.7506,0.0,0.8398,0.038,-0.0146,0.0973,0.5537224488509667,0.72727
+Offline GeoFree,Binary_SM_vs_PV,HistGB,0.7652,0.7473,0.0,0.8454,0.0306,-0.0301,0.0926,0.588741948245441,0.72727
+Offline GeoFree,ThreeClass_PV_SV_Game,FastMMNet (Mid-Concat),0.5275,0.5183,0.0115,0.7521,0.0,0.0,0.0,1.0,
+Offline GeoFree,ThreeClass_PV_SV_Game,LogReg,0.6008,0.5977,0.0,0.7814,0.0733,0.0082,0.1426,0.06528664003094752,0.31031
+Offline GeoFree,ThreeClass_PV_SV_Game,RandomForest,0.5183,0.5071,0.0,0.7231,-0.0093,-0.0823,0.072,0.6138669376701567,0.72727
+Offline GeoFree,ThreeClass_PV_SV_Game,HistGB,0.5667,0.5564,0.0,0.7852,0.0392,-0.0177,0.091,0.09613182451653121,0.34607
+Streaming Full,Binary_SM_vs_PV,FastMMNet (Mid-Concat),0.9469,0.9411,0.008,0.9855,0.0,0.0,0.0,1.0,
+Streaming Full,Binary_SM_vs_PV,LogReg,0.9119,0.9036,0.0,0.9758,-0.0351,-0.0798,-0.0044,0.06895823697410608,0.31031
+Streaming Full,Binary_SM_vs_PV,RandomForest,0.9622,0.9567,0.0,0.9833,0.0153,-0.0163,0.0519,0.6464622026641696,0.72727
+Streaming Full,Binary_SM_vs_PV,HistGB,0.9333,0.9257,0.0,0.9758,-0.0136,-0.0333,0.0069,0.17859213192217738,0.40183
+Streaming Full,ThreeClass_PV_SV_Game,FastMMNet (Mid-Concat),0.7653,0.7633,0.017,0.9016,0.0,0.0,0.0,1.0,
+Streaming Full,ThreeClass_PV_SV_Game,LogReg,0.723,0.7208,0.0,0.8792,-0.0423,-0.1071,0.0188,0.05728178831887735,0.31031
+Streaming Full,ThreeClass_PV_SV_Game,RandomForest,0.7302,0.7276,0.0,0.8687,-0.0352,-0.1151,0.0336,0.5321268306080775,0.72727
+Streaming Full,ThreeClass_PV_SV_Game,HistGB,0.7079,0.7034,0.0,0.8737,-0.0574,-0.1196,0.0042,0.06782564369192635,0.31031
+Streaming GeoFree,Binary_SM_vs_PV,FastMMNet (Mid-Concat),0.7432,0.7273,0.0083,0.8289,0.0,0.0,0.0,1.0,
+Streaming GeoFree,Binary_SM_vs_PV,LogReg,0.7311,0.7158,0.0,0.7954,-0.0121,-0.058,0.0343,0.40506194728448197,0.72727
+Streaming GeoFree,Binary_SM_vs_PV,RandomForest,0.7681,0.7442,0.0,0.8457,0.0249,-0.0281,0.0748,0.4589376428163603,0.72727
+Streaming GeoFree,Binary_SM_vs_PV,HistGB,0.7719,0.7554,0.0,0.8583,0.0286,-0.0114,0.0669,0.2692738656903938,0.53855
+Streaming GeoFree,ThreeClass_PV_SV_Game,FastMMNet (Mid-Concat),0.6169,0.6134,0.0291,0.8073,0.0,0.0,0.0,1.0,
+Streaming GeoFree,ThreeClass_PV_SV_Game,LogReg,0.623,0.6217,0.0,0.786,0.0061,-0.059,0.0704,0.8989443509148357,0.89894
+Streaming GeoFree,ThreeClass_PV_SV_Game,RandomForest,0.6151,0.61,0.0,0.7889,-0.0019,-0.0675,0.0611,0.8948604549327434,0.89894
+Streaming GeoFree,ThreeClass_PV_SV_Game,HistGB,0.5754,0.5637,0.0,0.7704,-0.0415,-0.1093,0.0296,0.14939944992022056,0.38417

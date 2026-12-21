@@ -1,0 +1,13 @@
+{
+  "mppus_eeg_rf_5x5_r2_mean": 0.0291,
+  "mppus_eeg_rf_5x5_r2_sd": 0.096,
+  "mppus_eeg_rf_5x5_r2_min": -0.0918,
+  "mppus_eeg_rf_5x5_r2_max": 0.1711,
+  "mppus_eeg_rf_perm100_p": 0.0891,
+  "feature_dims": {
+    "eeg": 26,
+    "et": 24,
+    "auto": 14,
+    "gesture": 4
+  }
+}

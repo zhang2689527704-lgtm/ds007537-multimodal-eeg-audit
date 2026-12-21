@@ -1,0 +1,11 @@
+control_task,config,n_win,oof_acc,oof_f1,oof_auc,perm_p_auc
+LateSM_vs_PV_1to1,Full Physio (Mid-Concat),900,0.933,0.933,0.9817,0.001
+LateSM_vs_PV_1to1,GeoFree Physio (Mid-Concat),900,0.7256,0.7254,0.8333,0.001
+LateSM_vs_PV_1to1,Strictly Screen-Invariant (EEG+Pupil+Auto),900,0.7144,0.7142,0.7694,0.001
+LateSM_vs_PV_1to1,EEG only,900,0.7274,0.7268,0.8108,0.001
+LateSM_vs_PV_1to1,PPG+GSR only,900,0.5748,0.5702,0.582,0.002
+NegCtrl_EarlySM_vs_LateSM,Full Physio (Mid-Concat),900,0.5333,0.5323,0.5374,0.05395
+NegCtrl_EarlySM_vs_LateSM,GeoFree Physio (Mid-Concat),900,0.5385,0.5357,0.5407,0.06294
+NegCtrl_EarlySM_vs_LateSM,Strictly Screen-Invariant (EEG+Pupil+Auto),900,0.4963,0.495,0.4885,0.70929
+NegCtrl_EarlySM_vs_LateSM,EEG only,900,0.4948,0.4884,0.4887,0.61738
+NegCtrl_EarlySM_vs_LateSM,PPG+GSR only,900,0.5578,0.5569,0.5553,0.00699

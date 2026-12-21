@@ -1,0 +1,15 @@
+# Reproducible Python environment for OpenNeuro ds007537 Multimodal Audit & Causal Streaming Pipeline
+# Verified on Python 3.11 (Windows 11, Intel Core i7-14650HX, 32 GB RAM, NVIDIA RTX 5060 Laptop GPU)
+numpy>=1.26,<3.0
+pandas>=2.2,<4.0
+scipy>=1.13,<2.0
+scikit-learn>=1.5,<2.0
+statsmodels>=0.14,<1.0
+mne>=1.7,<2.0
+neurokit2>=0.2.9,<1.0
+cvxopt>=1.3
+torch>=2.5
+matplotlib>=3.9,<4.0
+Pillow>=10.0
+pymupdf>=1.24
+google-genai>=1.0

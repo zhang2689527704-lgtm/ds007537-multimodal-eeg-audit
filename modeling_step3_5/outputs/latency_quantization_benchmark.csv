@@ -1,0 +1,15 @@
+task,pipeline,runtime,batch_size,n_params,size_kb,feat_eeg_ms,feat_et_ms,feat_auto_ms,feat_threaded_par_ms,feat_seq_ms,model_mean_ms,model_p95_ms,model_throughput_win_s,e2e_threaded_par_ms,e2e_seq_ms,oof_f1,oof_f1_sd,oof_acc,oof_int8_pred_agreement,oof_int8_max_prob_diff
+binary,Repaired_Streaming_MidConcat,FP32_CPU,1,36042,155.34,97.46,0.484,0.804,96.675,98.426,0.431,0.466,2320.2,97.11,98.86,0.9234,0.0037,0.9309,1.0,0.0
+binary,Repaired_Streaming_MidConcat,FP32_CPU,32,36042,155.34,97.46,0.484,0.804,96.675,98.426,0.908,1.049,35242.3,,,0.9234,0.0037,0.9309,1.0,0.0
+binary,Repaired_Streaming_MidConcat,INT8_CPU,1,36042,97.97,97.46,0.484,0.804,96.675,98.426,1.083,1.347,923.4,97.76,99.51,0.9242,0.0045,0.9316,0.99926,0.04728
+binary,Repaired_Streaming_MidConcat,INT8_CPU,32,36042,97.97,97.46,0.484,0.804,96.675,98.426,1.535,1.699,20846.9,,,0.9242,0.0045,0.9316,0.99926,0.04728
+binary,Repaired_Streaming_MidConcat,FP32_GPU,1,36042,155.34,97.46,0.484,0.804,96.675,98.426,1.229,2.35,813.7,97.9,99.66,0.9234,0.0037,0.9309,1.0,0.0
+binary,Repaired_Streaming_MidConcat,FP32_GPU,32,36042,155.34,97.46,0.484,0.804,96.675,98.426,1.11,1.141,28828.8,,,0.9234,0.0037,0.9309,1.0,0.0
+binary,Repaired_Streaming_LogReg,LogReg_CPU,1,69,0.27,97.46,0.484,0.804,96.675,98.426,0.0635,0.0676,15748.0,96.74,98.49,0.9012,0.0,0.9104,1.0,0.0
+triclass,Repaired_Streaming_MidConcat,FP32_CPU,1,36091,155.53,97.46,0.484,0.804,96.675,98.426,0.487,0.669,2053.4,97.16,98.91,0.6681,0.0187,0.6733,1.0,0.0
+triclass,Repaired_Streaming_MidConcat,FP32_CPU,32,36091,155.53,97.46,0.484,0.804,96.675,98.426,0.941,1.096,34006.4,,,0.6681,0.0187,0.6733,1.0,0.0
+triclass,Repaired_Streaming_MidConcat,INT8_CPU,1,36091,98.03,97.46,0.484,0.804,96.675,98.426,1.045,1.198,956.9,97.72,99.47,0.6699,0.0197,0.6751,0.99365,0.06163
+triclass,Repaired_Streaming_MidConcat,INT8_CPU,32,36091,98.03,97.46,0.484,0.804,96.675,98.426,1.594,1.887,20075.3,,,0.6699,0.0197,0.6751,0.99365,0.06163
+triclass,Repaired_Streaming_MidConcat,FP32_GPU,1,36091,155.53,97.46,0.484,0.804,96.675,98.426,1.295,2.232,772.2,97.97,99.72,0.6681,0.0187,0.6733,1.0,0.0
+triclass,Repaired_Streaming_MidConcat,FP32_GPU,32,36091,155.53,97.46,0.484,0.804,96.675,98.426,1.311,2.226,24408.8,,,0.6681,0.0187,0.6733,1.0,0.0
+triclass,Repaired_Streaming_LogReg,LogReg_CPU,1,207,0.81,97.46,0.484,0.804,96.675,98.426,0.0701,0.0908,14265.3,96.75,98.5,0.6831,0.0,0.6873,1.0,0.0

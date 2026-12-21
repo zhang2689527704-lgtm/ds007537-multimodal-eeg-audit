@@ -1,0 +1,19 @@
+task,config,ref_config,oof_acc,oof_f1,oof_f1_sd,oof_auc,delta_acc_vs_ref,wilcoxon_p_vs_ref,fdr_q_within_task,fdr_q_global
+Binary_SM_vs_PV,EEG Full (64-ch SpatialAttn + 39 Tab),EEG Full (64-ch SpatialAttn + 39 Tab),0.7274,0.7117,0.0116,0.8148,0.0,1.0,1.0,1.0
+Binary_SM_vs_PV,EEG-Tab-Only (Drop 64-ch SpatialAttn),EEG Full (64-ch SpatialAttn + 39 Tab),0.7543,0.7377,0.0048,0.8333,0.0269,0.0190650462358675,0.17159,0.17159
+Binary_SM_vs_PV,EEG-64x5-Only (Drop 39 Tabular),EEG Full (64-ch SpatialAttn + 39 Tab),0.7205,0.7046,0.0129,0.7669,-0.0069,0.8464833804095406,1.0,1.0
+Binary_SM_vs_PV,"GeoFree Full (EEG+ET_NoGeom+Auto, Mid-Concat)","GeoFree Full (EEG+ET_NoGeom+Auto, Mid-Concat)",0.7346,0.7187,0.0023,0.8403,0.0,1.0,1.0,1.0
+Binary_SM_vs_PV,"GeoFree Drop PPG+GSR (EEG+ET_NoGeom, Mid-Concat)","GeoFree Full (EEG+ET_NoGeom+Auto, Mid-Concat)",0.7407,0.726,0.0169,0.8486,0.0062,0.7701558931665646,1.0,1.0
+Binary_SM_vs_PV,Full Physio Mid-Concat (Primary),Full Physio Mid-Concat (Primary),0.9356,0.9286,0.0112,0.981,0.0,1.0,1.0,1.0
+Binary_SM_vs_PV,Full Physio Self-CrossAttn (Existing),Full Physio Mid-Concat (Primary),0.9262,0.9188,0.0212,0.9774,-0.0094,0.3301780715236163,0.7429,0.82816
+Binary_SM_vs_PV,Full Physio BB-STT EEG-Queried CrossAttn,Full Physio Mid-Concat (Primary),0.942,0.9355,0.0099,0.9836,0.0064,0.2197595621580069,0.65928,0.82816
+Binary_SM_vs_PV,GeoFree BB-STT EEG-Queried CrossAttn,"GeoFree Full (EEG+ET_NoGeom+Auto, Mid-Concat)",0.724,0.7082,0.0067,0.8342,-0.0106,0.05945023889247,0.26753,0.3567
+ThreeClass_PV_SV_Game,EEG Full (64-ch SpatialAttn + 39 Tab),EEG Full (64-ch SpatialAttn + 39 Tab),0.5423,0.5335,0.0075,0.6877,0.0,1.0,1.0,1.0
+ThreeClass_PV_SV_Game,EEG-Tab-Only (Drop 64-ch SpatialAttn),EEG Full (64-ch SpatialAttn + 39 Tab),0.5733,0.567,0.0164,0.731,0.031,0.0133228203693191,0.11991,0.17159
+ThreeClass_PV_SV_Game,EEG-64x5-Only (Drop 39 Tabular),EEG Full (64-ch SpatialAttn + 39 Tab),0.4915,0.4902,0.0194,0.6516,-0.0508,0.31869394823283,0.82816,0.82816
+ThreeClass_PV_SV_Game,"GeoFree Full (EEG+ET_NoGeom+Auto, Mid-Concat)","GeoFree Full (EEG+ET_NoGeom+Auto, Mid-Concat)",0.5275,0.5183,0.0115,0.7521,0.0,1.0,1.0,1.0
+ThreeClass_PV_SV_Game,"GeoFree Drop PPG+GSR (EEG+ET_NoGeom, Mid-Concat)","GeoFree Full (EEG+ET_NoGeom+Auto, Mid-Concat)",0.5458,0.5368,0.0156,0.7649,0.0183,0.3680713724310888,0.82816,0.82816
+ThreeClass_PV_SV_Game,Full Physio Mid-Concat (Primary),Full Physio Mid-Concat (Primary),0.7029,0.698,0.0156,0.8575,0.0,1.0,1.0,1.0
+ThreeClass_PV_SV_Game,Full Physio Self-CrossAttn (Existing),Full Physio Mid-Concat (Primary),0.6854,0.6816,0.0358,0.8494,-0.0175,0.8389208877041094,1.0,1.0
+ThreeClass_PV_SV_Game,Full Physio BB-STT EEG-Queried CrossAttn,Full Physio Mid-Concat (Primary),0.6955,0.6899,0.0198,0.857,-0.0074,0.2773356156112874,0.82816,0.82816
+ThreeClass_PV_SV_Game,GeoFree BB-STT EEG-Queried CrossAttn,"GeoFree Full (EEG+ET_NoGeom+Auto, Mid-Concat)",0.5246,0.5127,0.0034,0.7565,-0.0029,0.8505433999149344,1.0,1.0

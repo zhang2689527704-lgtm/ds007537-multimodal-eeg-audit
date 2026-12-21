@@ -1,0 +1,5 @@
+task,pipeline,n_seeds,fp32_oof_f1_mean,fp32_oof_f1_sd,int8_oof_f1_mean,int8_oof_f1_sd,agree_mean,agree_min,max_prob_diff_mean,max_prob_diff_worst
+Binary_SM_vs_PV,Offline_MidConcat,3,0.9286,0.0112,0.9277,0.0117,0.99877,0.99704,0.05553,0.06125
+Binary_SM_vs_PV,Streaming_MidConcat,3,0.9411,0.008,0.9403,0.0087,0.99827,0.99704,0.05913,0.07244
+ThreeClass_PV_SV_Game,Offline_MidConcat,3,0.698,0.0156,0.6959,0.0187,0.99286,0.99206,0.05806,0.06852
+ThreeClass_PV_SV_Game,Streaming_MidConcat,3,0.7633,0.017,0.7622,0.0165,0.99735,0.99603,0.05474,0.05546

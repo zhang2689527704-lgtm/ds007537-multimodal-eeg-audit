@@ -1,0 +1,13 @@
+task,regime,model,delta_acc_str_minus_off,ci95_lo,ci95_hi,wilcoxon_p,fdr_q
+Binary_SM_vs_PV,Full,Nested_LogReg,0.0007,-0.0422,0.037,0.69695,0.88396
+Binary_SM_vs_PV,Full,Compact_TabMLP_d24,0.0002,-0.0232,0.024,0.73663,0.88396
+Binary_SM_vs_PV,Full,FastMMNet_MidConcat,-0.0047,-0.0225,0.0104,0.60873,0.88396
+Binary_SM_vs_PV,GeoFree,Nested_LogReg,-0.0556,-0.117,-0.0052,0.07683,0.7218
+Binary_SM_vs_PV,GeoFree,Compact_TabMLP_d24,0.0286,-0.0069,0.0719,0.21302,0.7218
+Binary_SM_vs_PV,GeoFree,FastMMNet_MidConcat,0.0195,-0.0141,0.061,0.86106,0.93934
+ThreeClass_PV_SV_Game,Full,Nested_LogReg,0.0206,-0.0381,0.0714,0.2406,0.7218
+ThreeClass_PV_SV_Game,Full,Compact_TabMLP_d24,-0.0286,-0.0918,0.0363,0.46913,0.88396
+ThreeClass_PV_SV_Game,Full,FastMMNet_MidConcat,-0.0296,-0.0995,0.0373,0.61864,0.88396
+ThreeClass_PV_SV_Game,GeoFree,Nested_LogReg,-0.0262,-0.0802,0.023,0.58648,0.88396
+ThreeClass_PV_SV_Game,GeoFree,Compact_TabMLP_d24,0.036,-0.0172,0.0907,0.12748,0.7218
+ThreeClass_PV_SV_Game,GeoFree,FastMMNet_MidConcat,0.0177,-0.0397,0.0796,0.9696,0.9696

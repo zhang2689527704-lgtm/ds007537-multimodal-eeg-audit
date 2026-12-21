@@ -1,0 +1,45 @@
+{
+  "n_windows": 150,
+  "n_subjects": 30,
+  "algorithmic_window_ms": 20000.0,
+  "eeg_ms": {
+    "n": 150,
+    "mean_ms": 97.46,
+    "sd_ms": 3.618,
+    "median_ms": 97.137,
+    "p95_ms": 103.185,
+    "max_ms": 108.653
+  },
+  "et_imu_ms": {
+    "n": 150,
+    "mean_ms": 0.484,
+    "sd_ms": 0.036,
+    "median_ms": 0.481,
+    "p95_ms": 0.54,
+    "max_ms": 0.723
+  },
+  "ppg_gsr_ms": {
+    "n": 150,
+    "mean_ms": 0.804,
+    "sd_ms": 0.063,
+    "median_ms": 0.794,
+    "p95_ms": 0.909,
+    "max_ms": 1.185
+  },
+  "sequential_all_ms": {
+    "n": 150,
+    "mean_ms": 98.426,
+    "sd_ms": 3.496,
+    "median_ms": 98.262,
+    "p95_ms": 104.136,
+    "max_ms": 111.32
+  },
+  "threaded_parallel_all_ms": {
+    "n": 150,
+    "mean_ms": 96.675,
+    "sd_ms": 3.4,
+    "median_ms": 96.534,
+    "p95_ms": 102.116,
+    "max_ms": 108.586
+  }
+}
